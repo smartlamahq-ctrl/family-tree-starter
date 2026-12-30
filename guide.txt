@@ -171,7 +171,7 @@ Use the first way that works here:
 <script type="application/json" id="my-family">{}</script>
 <script type="text/plain" id="my-tree">[]</script>
 <script type="application/json" id="my-pictures">{}</script>
-<script src="https://cdn.jsdelivr.net/gh/smartlamahq-ctrl/family-tree-starter@1/family-tree.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/smartlamahq-ctrl/family-tree-starter@v1/family-tree.js"></script>
 <p>The family tree is loading. If this line stays, save this page and open it in a browser.</p>
 </body></html>
 ```
