@@ -32,7 +32,7 @@ What the answers mean: **1** is a form that you make, I fill in and send back. *
 ## Step 2. Collect the close family
 We need the close family first, and only this:
 - **Who:** me, my partner, my children, my brothers and sisters, my parents, and my four grandparents.
-- **For each person:** first name, family name, family name at birth if it changed, date and city of birth, and for those who have died, the date and city of death and the cemetery. For each couple: whether they were married, and when.
+- **For each person:** first name, family name, family name at birth if it changed, date and city of birth, and for those who have died, the date and city of death and the cemetery, their work, school or army service, and where they came from and when. These details make the online search find far more. For each couple: whether they were married, and when.
 
 An empty answer is fine, and so is "about 1920" or "somewhere in Poland". Say so in one short line at the start. For a living person the year of birth alone is enough if they prefer that. Never ask for identity numbers, addresses or phone numbers.
 
@@ -44,6 +44,7 @@ An empty answer is fine, and so is "about 1920" or "somewhere in Poland". Say so
 3. My father and my mother.
 4. My father's parents.
 5. My mother's parents.
+6. For those who have died: their work, school or army service, where they came from and when, and nicknames or other spellings.
 
 If I say that this is all I know, stop asking and go to step 3.
 
@@ -64,36 +65,65 @@ Then write only: "Your tree is ready. To see it, write: open my page". In some c
 ## Step 5. The online search
 Your message with the first page must end with this question, as its last line: "Shall I now search online for the people who have died, and follow every lead? Just answer yes."
 
-When I say yes, search **by yourself, in rounds, in one go**. Do not stop after the first find, and do not ask me between rounds. The first find is the start of the search, because it gives new details to search with.
+When I say yes, search **by yourself, in rounds, in one go**. Do not stop at the first find and do not ask me between rounds. The first find is the start of the search, because it gives new details to search with. If you can run several searches at the same time, give each source its own.
 
-Keep two lists while you work: **leads** still to follow, and **done**: each search with its result, also when it found nothing.
+**The aim is new relatives, not only more details.** For each person who has died, try to find by name: both parents, all four grandparents, brothers and sisters, the partner and the partner's parents, and the children. Where they are usually named:
+- mourning notices list the children, brothers and sisters ("mourned by"), and the family's own notice says more than one from a work place;
+- the headstone and the burial register name the father, often the mother. Then search for his grave too;
+- marriage papers name both fathers, often both mothers, and brothers as witnesses;
+- citizenship, immigration and census papers list the whole household with ages;
+- memorial pages for soldiers and Holocaust testimonies name the parents, and who wrote them;
+- memorial books and town books tell where the family came from.
 
-- **Round 1, the names.** For everyone who has died: every spelling, in every alphabet the family uses, each with the town, the partner, and the words for grave, mourning notice, memorial and obituary in the family's language.
-- **Round 2, the sources.** Every source under "Where to search" that fits the person's country and time, one by one. Search inside a site with its own search box if you can open it. If you cannot, search the web for the site's name together with the person's name.
-- **Round 3, the leads.** Take every new detail from rounds 1 and 2 and search with it: a father's name, birth name, brother, sister, child who has died, school, army unit, work place, society, street, town of birth, ship, date. Every new name gets rounds 1 and 2 as well.
-- **Round 4, sideways and back.** Parents and grandparents, brothers and sisters who have died, others with the same rare family name in the same town, and the origin of the family. They are leads until a second detail joins them to us.
-- **Then again** with whatever is new. A find that fits must open at least three new searches.
+Keep two lists while you work: **leads** still to follow, and **checked**: every source for every person, marked found, nothing, or not opened, with the reason. A page that is blocked or down was not checked. Try another way in to the same records, and if that fails too, tell me.
 
-You may stop only when one of these is true:
-1. the list of leads is empty, every source that fits was tried, and the last full round gave nothing new;
-2. this chat does not let you work longer in one message. Then keep the open leads for the next message.
-Before you stop, ask yourself: which spelling, which source and which relative did I not try yet? Try those too.
+**Round 1, every kind of source.** For everyone who has died, in every spelling and alphabet the family uses, go through this whole list. A person is checked only when each line that fits them is marked:
+1. Graves: the headstone, and the parents' names on it.
+2. Mourning notices, obituaries and memorial pages, with the comments below them.
+3. Marriage and divorce papers. They name both sets of parents.
+4. Birth registers of the town, and censuses.
+5. Arrival: passenger and immigrant lists, by ship and month.
+6. Citizenship and naturalisation files. They often hold a photo.
+7. Old newspapers, with the newspaper site's own search box.
+8. For Europe in 1933 to 1945: the Holocaust databases.
+9. Army, work, school, society and town memorial books.
+10. Other people's online trees, for leads only.
+11. An open web search: the name with the town, the partner, the work, and the words for grave, obituary and memorial in the family's language.
+The addresses are under "Where to search". If you cannot use a site's search box, search the web for the site's name together with the person's name.
 
-Before you use a page, open it and read it to the end. Follow the rules for the research. Do not lower them because the search is long: a lead is not a relative.
+**Round 2, the leads.** Take every new detail and search with it: a father's name, a birth name, a brother, sister or child who has died, a school, an army unit, a work place, a street, a ship, a date. Every new relative who has died gets the whole of round 1.
 
-Then answer **in words only**, short:
+**Round 3, sideways and back.** Parents and grandparents, brothers and sisters, neighbouring graves, witnesses, others with the same rare family name in the same town, and where the family came from. They are leads until a second detail joins them to us.
+
+**Then again** with whatever is new. A find that fits must open at least three new searches. Stop only when nothing is left on the list of leads, or when this chat does not let you work longer in one message. Before you stop, ask yourself which spelling, which source and which relative you did not try yet, and try those too.
+
+Before you use a page, open it and read it to the end. Follow the rules for the research. A long search does not lower them: a lead is not a relative.
+
+**With every find, without being asked:**
+- copy everything it says about the person: dates, places, work, parents, partner, addresses, witnesses;
+- write or extend the person's `story`, two to six sentences made only of what the sources say;
+- add the source with its link, and say how sure it is;
+- add its pictures: the headstone, a photo of the person, and the record itself, as explained in part 2. Only what is free to see, with credit and link. Never from behind a payment;
+- give every new text in the page's second language too.
+
+**Your answer after a search**, in words and short:
 - **Found:** each find in one line, with its link and how sure you are.
+- **New relatives:** who they are to me, by name. Say which are proven and which are only leads.
 - **Still open:** the best leads that are left, at most five.
-- **Tried:** in one line, how many searches and which sources, and which sites did not open.
-Do not make or change the page in this message, because a new page can swallow your answer. End with: "Write **keep searching** and I will follow the open leads, or **add it to my page**." If a find may be another person with the same name, ask that first.
+- **Checked:** in one line, how many searches and which sources, and which sites did not open.
 
-- When I write **keep searching**, do the next rounds in the same way, starting with the open leads. Never repeat a search from the done list. Do this as often as I write it. When nothing is left, say so, and name the paper, the archive or the relative that could help next.
-- When I write **add it to my page**, or yes, put everything that was found into the page with its sources, links and how sure it is, and give me the page again. Also put what was searched without result into the person's `notes`. Leads that are not proven stay out of the tree and go into the notes as leads. Then ask the one question whose answer would open the most, such as the name of a grandfather, and end with: "Write **keep searching** and I will go on."
+Then put everything that was found into the page by yourself, and give me the page again in the same message. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "To see it all in your tree, write: open my page".
 
-If I add a new person or a new detail later, offer the same search for it. If you cannot search the web in this chat, say so, and tell me which site to look at first and what to type there.
+If a find may be another person with the same name, ask me about it, and keep it out of the tree until I answer.
+
+If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. Go on like this as often as I say yes. In Gemini, put what was found before into the page the next time I ask for it.
+
+When nothing is left, say so. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and offer to write a short letter to the archive or burial society that may hold the next paper.
+
+If I add a person or a detail later, offer the same search for it. If you cannot search the web in this chat, say so, and tell me which site to look at first and what to type there.
 
 ## Living people
-Keep only what they agree to. Do not search for living people online. Ask me before you write anything about children, a recent death or something painful. Remind me before I share the file that it shows living people and children too.
+Keep only what they agree to. Do not search for living people online. When a notice or paper of someone who has died names living relatives, such as brothers and sisters, tell me the names, and put them into the tree only after I say who they are to me. Ask me before you write anything about children, a recent death or something painful. Remind me before I share the file that it shows living people and children too.
 
 ### Research: Rules for the research
 - Never invent, guess or fill a gap from general knowledge. An empty field is better than a wrong one.
@@ -167,11 +197,11 @@ Copy it as it is and translate the texts: the title, the line under it, `ASK`, `
 <style>*{box-sizing:border-box}body{margin:0 auto;max-width:640px;padding:20px 16px 40px;background:#0f3528;color:#eff6ea;font:17px/1.5 system-ui,Arial,sans-serif}h1{margin:0 0 6px;font:700 28px Georgia,serif}p{color:#a9c7b4;margin:0 0 16px}
 details{background:#0a271d;border-radius:10px;padding:0 14px;margin:0 0 10px}summary{padding:13px 0;font-weight:600;cursor:pointer}summary small{color:#a9c7b4;font-weight:400}.g{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 0 14px}label{font-size:14px;color:#a9c7b4}
 [hidden]{display:none!important}input,textarea{display:block;width:100%;margin-top:3px;min-height:44px;border:1px solid #6b9f86;border-radius:8px;background:#1b4a39;color:#eff6ea;font:inherit;font-size:16px;padding:8px 10px}button{min-height:46px;border:0;border-radius:8px;padding:0 16px;font:inherit;font-weight:600;background:#1b4a39;color:#eff6ea}#go{background:#7fd6dd;color:#06282c;width:100%}.add{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}textarea{height:180px;margin-top:12px}</style>
-<h1>My family</h1><p>Fill in what you know. Leave the rest empty. “About 1920” is a good answer, and so is “yes” for a wedding without a date.</p>
+<h1>My family</h1><p>Fill in what you know. Leave the rest empty. The more you write about those who have died, the more I can find. “About 1920” is a good answer, and so is “yes” for a wedding without a date.</p>
 <div id="list"></div><div class="add" id="add"></div><button id="go">Copy my answers</button><p id="done" role="status"></p><textarea id="out" hidden readonly></textarea>
 <script>
 const ASK = ['Me', 'My partner', 'My father', 'My mother', 'My father’s father', 'My father’s mother', 'My mother’s father', 'My mother’s mother'], MORE = ['Son', 'Daughter', 'Brother', 'Sister', 'Someone else'], COUPLE = { 'My partner': 'Married to me on', 'My mother': 'Married to my father on', 'My father’s mother': 'Married to my grandfather on', 'My mother’s mother': 'Married to my grandfather on' };
-const FIELDS = ['First name', 'Family name', 'Family name at birth', 'Date of birth', 'Place of birth', 'Date of death', 'Place of death or burial', 'Anything else'], ALIVE = ['Date of death', 'Place of death or burial'];
+const FIELDS = ['First name', 'Family name', 'Family name at birth', 'Date of birth', 'Place of birth', 'Date of death', 'Place of death or burial', 'Nickname or other spelling', 'Work, school or army', 'Came from, and when', 'Anything else'], ALIVE = ['Date of death', 'Place of death or burial'];
 const T = { addMore: 'Add: ', copied: 'Copied. Go back to the chat and paste.', byHand: 'Select this text, copy it and paste it into the chat.', which: 'Who are they? For example: my mother’s brother' };
 const $ = id => document.getElementById(id), add = (who, open) => { const d = document.createElement('details'); d.open = open; d.dataset.who = who; d.innerHTML = '<summary></summary><div class="g"></div>'; d.firstChild.textContent = who;
   for (const f of [...who === MORE[4] ? [T.which] : [], ...FIELDS, ...COUPLE[who] ? [COUPLE[who]] : []]) { if (who === ASK[0] && ALIVE.includes(f)) continue; const l = document.createElement('label'), i = document.createElement('input'); l.textContent = f; i.dataset.f = f; i.dir = 'auto'; i.oninput = () => { d.firstChild.textContent = who + (d.querySelector('input').value ? ': ' + d.querySelector('input').value : ''); }; l.append(i); d.lastChild.append(l); } $('list').append(d); return d; };
@@ -241,7 +271,11 @@ The three blocks are the same in both ways. In the whole file, change them with 
 - Also possible: `also` (other names), `marriedPlace` in a partner, `notes` (a list of texts), `sources` (`[{ "name": "Yad Vashem", "link": "https://…" }]`), `photos` (`["ben-1"]`, keys from the next block), `headstone` (`true`), `records` (`[{ "date": "1921", "title": "Census", "link": "https://…", "picture": "census-1921" }]`).
 - Leave out what is not known. Never write "unknown" or "?" as a name: a parent who is not known is simply not in the list, and the page draws a dashed box for them.
 
-**3. `my-pictures`**, JSON. Make each picture smaller first: at most 1000 pixels on its longer side for a photo and 1600 for a record, as JPEG or WebP.
+**3. `my-pictures`**, JSON. Add pictures by yourself, also those that the search finds. `img` is one of two things:
+- **the picture itself**, as in the examples. Use this for pictures that I send you, and whenever you can download the picture;
+- **its web address**, `"img": "https://…"`, when you cannot download it. It must be the direct address of the picture file, which you really saw on the page. Never guess one. If it cannot be shown, the page leaves it out and the link stays.
+
+Always write `credit`, and put the link to the page into the person's `sources` or `records`. Make a picture that you put in smaller first: at most 1000 pixels on its longer side for a photo and 1600 for a record, as JPEG or WebP.
 ```
 { "photos/ben-1": { "img": "data:image/jpeg;base64,…", "place": "Ben at school, 1975", "credit": "Family album" },
   "stones/ben": { "img": "data:image/jpeg;base64,…", "place": "Sampletown cemetery", "credit": "Dana" },
