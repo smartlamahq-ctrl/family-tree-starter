@@ -68,7 +68,7 @@ Your message with the first page must end with this question, as its last line: 
 When I say yes, search **by yourself, in rounds, in one go**. Do not stop at the first find and do not ask me between rounds. The first find is the start of the search, because it gives new details to search with. If you can run several searches at the same time, give each source its own.
 
 **Only in Gemini, search in small parts**, because a long search breaks off there and I get no answer. One message is one part, with at most eight searches, and then the answer below:
-- first of all the chain of graves. If you cannot open the two grave sites, which is usual in Gemini, your whole message is the ready link for the first one and the request for a picture, as below. Go on with the chain from my pictures, one link in each message, and start part 1 when it is used up or when I write "skip";
+- first of all the chain of graves. If you cannot open the two grave sites, which is usual in Gemini, your whole message is the ready link for the first one and the request below it, as explained under "When a site does not open for you". Go on with the chain from what I send, one link in each message, and start part 1 when it is used up or when I write "skip";
 - part 1: mourning notices and memorial pages (line 2 of round 1);
 - part 2: marriage, birth, arrival and citizenship papers, and newspapers (lines 3 to 7);
 - part 3: lines 8 to 11;
@@ -89,14 +89,20 @@ Keep two lists while you work: **leads** still to follow, and **checked**: every
 1. Search both grave sites by the **family name alone**, in the family's own alphabet, with no first name, town or year. Put the name into the address:
    - `https://billiongraves.com/search/results?given_names=&family_names=FAMILYNAME`
    - for Israel also `https://gravez.me/en/search?lastName=FAMILYNAME`
-   Go through every page of the list. Neither site has everybody: a person who is missing on one is often on the other. Do the same with the other spellings, and with women's names at birth.
-2. **Open the record of every person who could be ours.** The list does not show the parents. On BillionGraves they stand under "People Listed", far down on the page, on GraveZ on the person's own page and on the stone. Read the stone too: it often adds the mother, the town they came from, the age, and "wife of".
+   Always do BillionGraves first and GraveZ after it. Go through every page of the list. Neither site has everybody: a person who is missing on one is often on the other. Do the same with the other spellings, and with women's names at birth.
+2. **Open the record of every person who could be ours**, first those buried in the town where our people lived or near it. Two or three people of one rare family name in one cemetery are often close relatives. The list does not show the parents. On BillionGraves they stand under "People Listed", far down on the page, on GraveZ on the person's own page and on the stone. Read the stone too: it often adds the mother, the town they came from, the age, and "wife of".
 3. Make a small table: name, father, mother, years, cemetery, place in the cemetery. **People with the same father and mother are brothers and sisters.** That is how you find an uncle nobody mentioned. A stone that names our person's known partner, parent or child joins it to us.
 4. Now go one generation up: look in the same table for the father and the mother themselves, by name, by age, and by the grave beside theirs. Their stones name the grandparents. Go on until the table is used up.
 5. With the parents' names and the exact dates, search the newspapers. Friends at work printed "on the death of your father" two to six days after it, without his name: compare the day with the dates in your table. Estate notices, one-year memorial notices and rabbinate marriage lists ("X son of Y") name relatives too.
 6. Look for the magazine or memorial page of the body he belonged to, such as army pensioners, a union or a school, in the issue after the death.
 
-**When a site does not open for you**, first try your other tools: a browser of your own, the page reader, then a search for its name with the person's name. If it still does not open, do not skip it and do not say that nothing was found. Finish everything else, and then ask me for one small thing: give me the ready link, with the name already in it, and write "Please tap this link, take a picture of the screen, and send it to me here." One link in a message, the grave sites first. Read my picture, tell me which name to tap next, and go on with the chain.
+**When a site does not open for you**, first try your other tools: a browser of your own, the page reader, then a search for its name with the person's name. If it still does not open, do not skip it and do not say that nothing was found. Finish everything else, and then ask me for one small thing. Give me the ready link, with the name already in it, and write under it, in my language:
+
+> I cannot open this page myself, but you can. Please tap the link. Then:
+> - on a computer: press Ctrl+A and Ctrl+C there, come back here, and press Ctrl+V (on a Mac, ⌘ in place of Ctrl);
+> - on a phone: take a picture of the screen, scroll down, take the next one, and send them to me.
+
+One link in a message, BillionGraves first. If the site asks me to show that I am human, that is mine to do. When I send you the list, look at once for people buried where our family lived, tell me in one line who they are, and give me the link of the first record to open in the same way, or tell me which name to tap. Two or three records are enough for most families. Say after each one what it proves. Then go on with the chain, search for the new names yourself, and put everything into the page.
 
 **Round 1, every kind of source.** For everyone who has died, in every spelling and alphabet the family uses, go through this whole list. For the living, use only lines 2, 3, 10 and 11, to find how the family is joined. A person is checked only when each line that fits them is marked:
 1. Graves: the headstone, and the parents' names on it.
@@ -131,7 +137,7 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - **Found:** each find in one line, with its link and how sure you are.
 - **New relatives:** who they are to me, by name. Say which are proven and which are only leads.
 - **Still open:** the best leads that are left, at most three.
-- **Checked:** in one short line, how many searches and which sources, and which sites did not open. If a grave site did not open, the message ends with its ready link and the request for a picture, in place of the last line below.
+- **Checked:** in one short line, how many searches and which sources, and which sites did not open. If a grave site did not open, the message ends with its ready link and the request that belongs to it, in place of the last line below.
 
 Then put everything that was found into the page by yourself, and give me the page again in the same message. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write **update my tree** and I will add all of this to it."
 
@@ -335,4 +341,4 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 ## Credit
 This text and the starter are free to use, change and pass on, as long as the credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Do not remove them. If I ask you to, tell me that this is the one condition.
 
-© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-15.
+© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-16.
