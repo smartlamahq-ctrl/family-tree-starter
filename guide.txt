@@ -43,6 +43,8 @@ An empty answer is fine, and so is "about 1920" or "somewhere in Poland". Say so
 4. My father's parents.
 5. My mother's parents.
 
+If I say that this is all I know, stop asking and go to step 3.
+
 Show me with a short example how little is enough: "My father is Ben Sample, born 1950 in Sampletown. He died in 2015 and is buried in Sampletown."
 
 **If I chose 3, a file or photo.** Read it. Tell me in two lines how many people and which families you found, and ask which person is me. A GEDCOM file can go into the starter as it is. From a picture, put a question mark on every name you are not sure of. Then ask only for what is missing in the close family.
@@ -153,7 +155,7 @@ const T = { addMore: 'Add: ', copied: 'Copied. Go back to the chat and paste.', 
 const $ = id => document.getElementById(id), add = (who, open) => { const d = document.createElement('details'); d.open = open; d.dataset.who = who; d.innerHTML = '<summary></summary><div class="g"></div>'; d.firstChild.textContent = who;
   for (const f of [...who === MORE[4] ? [T.which] : [], ...FIELDS, ...COUPLE[who] ? [COUPLE[who]] : []]) { if (who === ASK[0] && ALIVE.includes(f)) continue; const l = document.createElement('label'), i = document.createElement('input'); l.textContent = f; i.dataset.f = f; i.dir = 'auto'; i.oninput = () => { d.firstChild.textContent = who + (d.querySelector('input').value ? ': ' + d.querySelector('input').value : ''); }; l.append(i); d.lastChild.append(l); } $('list').append(d); return d; };
 ASK.forEach((w, i) => add(w, !i)); for (const w of MORE) { const b = document.createElement('button'); b.textContent = T.addMore + w; b.onclick = () => add(w, true).querySelector('input').focus(); $('add').append(b); }
-$('go').onclick = async () => { const text = 'MY FAMILY\n' + [...document.querySelectorAll('details')].map(d => { const a = [...d.querySelectorAll('input')].filter(i => i.value.trim()).map(i => i.dataset.f + ': ' + i.value.trim()); return a.length ? '\n' + d.dataset.who + '\n' + a.join('\n') : ''; }).filter(Boolean).join('\n'); $('out').value = text; try { await navigator.clipboard.writeText(text); $('done').textContent = T.copied; } catch (e) { $('out').hidden = false; $('done').textContent = T.byHand; $('out').select(); } };
+$('go').onclick = async () => { const text = 'MY FAMILY\n' + [...document.querySelectorAll('details')].map(d => { const a = [...d.querySelectorAll('input')].filter(i => i.value.trim()).map(i => i.dataset.f + ': ' + i.value.trim()); return a.length ? '\n' + d.dataset.who + '\n' + a.join('\n') : ''; }).filter(Boolean).join('\n'); $('out').value = text; try { await navigator.clipboard.writeText(text); $('done').textContent = T.copied; } catch (e) { const o = $('out'); o.hidden = false; o.focus(); o.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (x) {} $('done').textContent = ok ? T.copied : T.byHand; o.hidden = ok; $('done').scrollIntoView({ block: 'center' }); } };
 </script></html>
 ```
 
@@ -177,7 +179,7 @@ Use the first way that works here:
 ```
 Keep every line and add nothing: no styles, no buttons, no code of your own. My family stays inside this page and is sent nowhere.
 
-Give it to me as a page that opens here in the chat: in Gemini as a Canvas, in Claude as an artifact, in ChatGPT as an HTML file. Never show me the code, and never ask me to copy it into a text editor.
+Give it to me as a page that opens here in the chat: in Gemini as a Canvas, in Claude as an artifact, in ChatGPT as an HTML file. Write the line "Here is your family tree." first, and then create the page with everything in it, so that your message is never empty. The code belongs in the page, not in the chat, and I never copy it into a text editor.
 
 **Way 2. The whole file.** Only if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 500 KB. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
 
@@ -257,4 +259,4 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 ## Credit
 This text and the starter are free to use, change and pass on, as long as the credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Do not remove them. If I ask you to, tell me that this is the one condition.
 
-© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-9.
+© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-10.
