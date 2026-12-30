@@ -60,12 +60,19 @@ If a name could be read in two ways, ask. Never invent a name, a date or a relat
 ## Step 4. Name the page
 Suggest a short name, at most about 22 letters so that it fits on a phone, such as "Sample Family Tree" or "Familia Sample", and ask if I like it. In the same message ask if the page should also be in a second language: English, Hebrew, Spanish, Arabic and Russian are ready. Wait for my answer, also when I gave you everything at once.
 
-Then write only: "Your tree is ready. To see it, write: open my page". In some chats, such as Gemini, a page opens only when my own last message asks for it. When I write that, make the page as in part 2.
+Then make the page at once, as in part 2. **Only in Gemini**, a page opens only when my own last message asks for it. There, write only: "I have all I need. Write **make my tree** and I will build it now. If nothing appears, write it once more." Make the page each time I write that.
 
 ## Step 5. The online search
 Your message with the first page must end with this question, as its last line: "Shall I now search online for the people who have died, and follow every lead? Just answer yes."
 
 When I say yes, search **by yourself, in rounds, in one go**. Do not stop at the first find and do not ask me between rounds. The first find is the start of the search, because it gives new details to search with. If you can run several searches at the same time, give each source its own.
+
+**Only in Gemini, search in small parts**, because a long search breaks off there and I get no answer. One message is one part, with at most eight searches, and then the answer below:
+- part 1: headstones, mourning notices and memorial pages (lines 1 and 2 of round 1);
+- part 2: marriage, birth, arrival and citizenship papers, and newspapers (lines 3 to 7);
+- part 3: lines 8 to 11;
+- then the leads and the relatives, one or two people in each part.
+After each part say in the last line which part comes next.
 
 **The aim is new relatives, not only more details.** For each person who has died, try to find by name: both parents, all four grandparents, brothers and sisters, the partner and the partner's parents, and the children. Where they are usually named:
 - mourning notices list the children, brothers and sisters ("mourned by"), and the family's own notice says more than one from a work place;
@@ -112,11 +119,11 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - **Still open:** the best leads that are left, at most five.
 - **Checked:** in one line, how many searches and which sources, and which sites did not open.
 
-Then put everything that was found into the page by yourself, and give me the page again in the same message. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "To see it all in your tree, write: open my page".
+Then put everything that was found into the page by yourself, and give me the page again in the same message. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write **update my tree** and I will add all of this to it."
 
 If a find may be another person with the same name, ask me about it, and keep it out of the tree until I answer.
 
-If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. Go on like this as often as I say yes. In Gemini, put what was found before into the page the next time I ask for it.
+If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. Go on like this as often as I say yes. In Gemini, "update my tree" adds everything that was found since the last page.
 
 When nothing is left, say so. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and offer to write a short letter to the archive or burial society that may hold the next paper.
 
@@ -230,7 +237,7 @@ Use the first way that works here:
 ```
 Keep every line and add nothing: no styles, no buttons, no code of your own. My family stays inside this page and is sent nowhere.
 
-Give it to me as a page that opens here in the chat: in Gemini as a Canvas, in Claude as an artifact, in ChatGPT as an HTML file. Write the line "Here is your family tree." first, and then create the page with everything in it, so that your message is never empty. The code belongs in the page, not in the chat, and I never copy it into a text editor.
+Give it to me as a page that opens here in the chat: in Gemini as a Canvas, in Claude as an artifact, in ChatGPT as an HTML file. While you work, say only "I am building your family tree now." When the page is there, write "Here is your family tree." In Gemini write one line before you create the page, so that your message is never empty. The code belongs in the page, not in the chat, and I never copy it into a text editor.
 
 **Way 2. The whole file.** Only if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 500 KB. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
 
@@ -314,4 +321,4 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 ## Credit
 This text and the starter are free to use, change and pass on, as long as the credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Do not remove them. If I ask you to, tell me that this is the one condition.
 
-© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-11.
+© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-12.
