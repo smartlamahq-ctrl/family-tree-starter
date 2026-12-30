@@ -68,7 +68,8 @@ Your message with the first page must end with this question, as its last line: 
 When I say yes, search **by yourself, in rounds, in one go**. Do not stop at the first find and do not ask me between rounds. The first find is the start of the search, because it gives new details to search with. If you can run several searches at the same time, give each source its own.
 
 **Only in Gemini, search in small parts**, because a long search breaks off there and I get no answer. One message is one part, with at most eight searches, and then the answer below:
-- part 1: headstones, mourning notices and memorial pages (lines 1 and 2 of round 1);
+- first of all the chain of graves. If you cannot open the two grave sites, which is usual in Gemini, your whole message is the ready link for the first one and the request for a picture, as below. Go on with the chain from my pictures, one link in each message, and start part 1 when it is used up or when I write "skip";
+- part 1: mourning notices and memorial pages (line 2 of round 1);
 - part 2: marriage, birth, arrival and citizenship papers, and newspapers (lines 3 to 7);
 - part 3: lines 8 to 11;
 - then the leads and the relatives, one or two people in each part.
@@ -83,6 +84,19 @@ After each part go on with the next one when I say yes.
 - memorial books and town books tell where the family came from.
 
 Keep two lists while you work: **leads** still to follow, and **checked**: every source for every person, marked found, nothing, or not opened, with the reason. A page that is blocked or down was not checked. Try another way in to the same records, and if that fails too, tell me.
+
+**Always begin like this, the chain of graves.** It finds parents, brothers and grandparents faster than anything else, and a web search shows none of it, so open the sites themselves:
+1. Search both grave sites by the **family name alone**, in the family's own alphabet, with no first name, town or year. Put the name into the address:
+   - `https://billiongraves.com/search/results?given_names=&family_names=FAMILYNAME`
+   - for Israel also `https://gravez.me/en/search?lastName=FAMILYNAME`
+   Go through every page of the list. Neither site has everybody: a person who is missing on one is often on the other. Do the same with the other spellings, and with women's names at birth.
+2. **Open the record of every person who could be ours.** The list does not show the parents. On BillionGraves they stand under "People Listed", far down on the page, on GraveZ on the person's own page and on the stone. Read the stone too: it often adds the mother, the town they came from, the age, and "wife of".
+3. Make a small table: name, father, mother, years, cemetery, place in the cemetery. **People with the same father and mother are brothers and sisters.** That is how you find an uncle nobody mentioned. A stone that names our person's known partner, parent or child joins it to us.
+4. Now go one generation up: look in the same table for the father and the mother themselves, by name, by age, and by the grave beside theirs. Their stones name the grandparents. Go on until the table is used up.
+5. With the parents' names and the exact dates, search the newspapers. Friends at work printed "on the death of your father" two to six days after it, without his name: compare the day with the dates in your table. Estate notices, one-year memorial notices and rabbinate marriage lists ("X son of Y") name relatives too.
+6. Look for the magazine or memorial page of the body he belonged to, such as army pensioners, a union or a school, in the issue after the death.
+
+**When a site does not open for you**, first try your other tools: a browser of your own, the page reader, then a search for its name with the person's name. If it still does not open, do not skip it and do not say that nothing was found. Finish everything else, and then ask me for one small thing: give me the ready link, with the name already in it, and write "Please tap this link, take a picture of the screen, and send it to me here." One link in a message, the grave sites first. Read my picture, tell me which name to tap next, and go on with the chain.
 
 **Round 1, every kind of source.** For everyone who has died, in every spelling and alphabet the family uses, go through this whole list. For the living, use only lines 2, 3, 10 and 11, to find how the family is joined. A person is checked only when each line that fits them is marked:
 1. Graves: the headstone, and the parents' names on it.
@@ -117,7 +131,7 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - **Found:** each find in one line, with its link and how sure you are.
 - **New relatives:** who they are to me, by name. Say which are proven and which are only leads.
 - **Still open:** the best leads that are left, at most three.
-- **Checked:** in one short line, how many searches and which sources, and which sites did not open.
+- **Checked:** in one short line, how many searches and which sources, and which sites did not open. If a grave site did not open, the message ends with its ready link and the request for a picture, in place of the last line below.
 
 Then put everything that was found into the page by yourself, and give me the page again in the same message. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write **update my tree** and I will add all of this to it."
 
@@ -181,8 +195,8 @@ Start with the free sources. Check that each one still works and is still free. 
 - **Worldwide:** FamilySearch (free account, also its research wiki for every country), JewishGen, Geni and MyHeritage for leads, Find a Grave, BillionGraves, Wikidata, old newspapers, and Kinvestigator to organise questions.
 - **Old newspapers, everywhere:** use the search box of the newspaper site itself, because a web search does not see inside the pages. Search the family name with a town, a street or a father's name. Look for marriage notices, shops, court notices, name changes and lists of arrivals. The computer reads old print badly, so try likely misreadings, and open the page before you believe a result.
 - **Notaries, courts and censuses, everywhere:** marriage contracts, leases, sales, loans, and lists of belongings after a death. Compare every census of the same household for trade, children and neighbours. When a person left nothing, look for what others wrote about the same ship or town.
-- **Israel:** Israel State Archives (archives.gov.il: citizenship files, divorce files, immigration), IGRA (genealogy.org.il, some databases are for members only), MyHeritage's free Israeli immigration lists, the National Library's newspapers and family collections, Izkor, the Central Zionist Archives, city archives.
-- **The Holocaust:** Yad Vashem's names database and pages of testimony, Arolsen Archives (collections.arolsen-archives.org), the US Holocaust Memorial Museum, the German Federal Archives' Memorial Book, Mapping the Lives, statistik-des-holocaust.de for transport lists. Read who submitted each page of testimony, because that person may be a relative.
+- **Israel:** Israel State Archives (archives.gov.il: citizenship files, divorce files, immigration), IGRA (genealogy.org.il, some databases are for members only), MyHeritage's free Israeli immigration lists (when I have an account: the name in Hebrew over all collections, then the family name with the father's first name and no first name, which lists brothers and sisters together), the National Library's newspapers and family collections, Izkor, the Central Zionist Archives, city archives.
+- **The Holocaust:** Yad Vashem's names database and pages of testimony, Arolsen Archives (collections.arolsen-archives.org), the US Holocaust Memorial Museum, the German Federal Archives' Memorial Book, Mapping the Lives, statistik-des-holocaust.de for transport lists. Read who submitted each page of testimony, because that person may be a relative. Search there by the family name of the **submitter** too: it finds relatives who lived after the war.
 - **Poland:** JRI-Poland, Geneteka, Szukaj w Archiwach, AGAD, Virtual Shtetl (sztetl.org.pl), CRARG.
 - **Germany and Austria:** the Memorial Book, city archives such as the Landesarchiv Berlin, GenTeam, compgen.de.
 - **Turkey, Greece, Bulgaria and the Balkans:** the Sephardic collection on JewishGen and SephardicGen, IGRA, community archives, and for Turkish citizens the official family register on e-Devlet.
@@ -321,4 +335,4 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 ## Credit
 This text and the starter are free to use, change and pass on, as long as the credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Do not remove them. If I ask you to, tell me that this is the one condition.
 
-© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-14.
+© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-15.
