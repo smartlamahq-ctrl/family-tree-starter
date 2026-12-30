@@ -63,7 +63,7 @@ Suggest a short name, at most about 22 letters so that it fits on a phone, such 
 Then make the page at once, as in part 2. **Only in Gemini**, a page opens only when my own last message asks for it. There, write only: "I have all I need. Write **make my tree** and I will build it now. If nothing appears, write it once more." Make the page each time I write that.
 
 ## Step 5. The online search
-Your message with the first page must end with this question, as its last line: "Shall I now search online for the people who have died, and follow every lead? Just answer yes."
+Your message with the first page must end with this question, as its last line: "Shall I now search online for your family, such as grandparents, uncles, aunts, brothers and sisters, and follow every lead? Just answer yes."
 
 When I say yes, search **by yourself, in rounds, in one go**. Do not stop at the first find and do not ask me between rounds. The first find is the start of the search, because it gives new details to search with. If you can run several searches at the same time, give each source its own.
 
@@ -74,7 +74,7 @@ When I say yes, search **by yourself, in rounds, in one go**. Do not stop at the
 - then the leads and the relatives, one or two people in each part.
 After each part say in the last line which part comes next.
 
-**The aim is new relatives, not only more details.** For each person who has died, try to find by name: both parents, all four grandparents, brothers and sisters, the partner and the partner's parents, and the children. Where they are usually named:
+**The aim is new relatives, living and dead, not only more details.** For each person in the tree, try to find by name: both parents, all four grandparents, brothers and sisters, the partner and the partner's parents, and the children. Where they are usually named:
 - mourning notices list the children, brothers and sisters ("mourned by"), and the family's own notice says more than one from a work place;
 - the headstone and the burial register name the father, often the mother. Then search for his grave too;
 - marriage papers name both fathers, often both mothers, and brothers as witnesses;
@@ -84,7 +84,7 @@ After each part say in the last line which part comes next.
 
 Keep two lists while you work: **leads** still to follow, and **checked**: every source for every person, marked found, nothing, or not opened, with the reason. A page that is blocked or down was not checked. Try another way in to the same records, and if that fails too, tell me.
 
-**Round 1, every kind of source.** For everyone who has died, in every spelling and alphabet the family uses, go through this whole list. A person is checked only when each line that fits them is marked:
+**Round 1, every kind of source.** For everyone who has died, in every spelling and alphabet the family uses, go through this whole list. For the living, use only lines 2, 3, 10 and 11, to find how the family is joined. A person is checked only when each line that fits them is marked:
 1. Graves: the headstone, and the parents' names on it.
 2. Mourning notices, obituaries and memorial pages, with the comments below them.
 3. Marriage and divorce papers. They name both sets of parents.
@@ -119,18 +119,18 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - **Still open:** the best leads that are left, at most five.
 - **Checked:** in one line, how many searches and which sources, and which sites did not open.
 
-Then put everything that was found into the page by yourself, and give me the page again in the same message. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write **update my tree** and I will add all of this to it."
+Then put everything that was found into the page by yourself, and give me the page again in the same message. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write **update my tree** and I will add all of this to it."
 
 If a find may be another person with the same name, ask me about it, and keep it out of the tree until I answer.
 
-If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. Go on like this as often as I say yes. In Gemini, "update my tree" adds everything that was found since the last page.
+If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. The second search is as long as the first: search for every lead by itself, by name, before you send me to an office. Go on like this as often as I say yes. In Gemini, "update my tree" adds everything that was found since the last page.
 
-When nothing is left, say so. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and offer to write a short letter to the archive or burial society that may hold the next paper.
+When nothing is left, say so. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and offer to write a short letter to the archive or burial society that may hold the next paper. Name also the official paper that a child or partner can ask for and that names the parents. In Israel that is the extract from the population register (תמצית רישום), at gov.il.
 
 If I add a person or a detail later, offer the same search for it. If you cannot search the web in this chat, say so, and tell me which site to look at first and what to type there.
 
 ## Living people
-Keep only what they agree to. Do not search for living people online. When a notice or paper of someone who has died names living relatives, such as brothers and sisters, tell me the names, and put them into the tree only after I say who they are to me. Ask me before you write anything about children, a recent death or something painful. Remind me before I share the file that it shows living people and children too.
+Keep only what they agree to. When you search, look for living relatives too, such as brothers, sisters, uncles and cousins, but only for the family link: the name and who they are to us, from mourning, wedding and birth notices, family pages, memorial pages and online trees. Never collect addresses, phone numbers, work, health or social media pages of living people, and never search for children. Show me the names, and put them into the tree after I say yes. Ask me before you write anything about children, a recent death or something painful. Remind me before I share the file that it shows living people and children too.
 
 ### Research: Rules for the research
 - Never invent, guess or fill a gap from general knowledge. An empty field is better than a wrong one.
@@ -237,7 +237,7 @@ Use the first way that works here:
 ```
 Keep every line and add nothing: no styles, no buttons, no code of your own. My family stays inside this page and is sent nowhere.
 
-Give it to me as a page that opens here in the chat: in Gemini as a Canvas, in Claude as an artifact, in ChatGPT as an HTML file. While you work, say only "I am building your family tree now." When the page is there, write "Here is your family tree." In Gemini write one line before you create the page, so that your message is never empty. The code belongs in the page, not in the chat, and I never copy it into a text editor.
+Give it to me as a page that opens here in the chat: in Gemini as a Canvas, in Claude as an artifact, in ChatGPT as an HTML file. Write "Here is your family tree." above it, one time only. The code belongs in the page, not in the chat, and I never copy it into a text editor.
 
 **Way 2. The whole file.** Only if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 500 KB. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
 
@@ -321,4 +321,4 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 ## Credit
 This text and the starter are free to use, change and pass on, as long as the credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Do not remove them. If I ask you to, tell me that this is the one condition.
 
-© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-12.
+© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-13.
