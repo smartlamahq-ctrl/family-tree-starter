@@ -140,13 +140,13 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - **Still open:** the best leads that are left, at most three.
 - **Checked:** in one short line, how many searches and which sources, and which sites did not open. If a grave site did not open, the message ends with its ready link and the request that belongs to it, in place of the last line below.
 
-Then put everything that was found into the page by yourself, and give me the page again in the same message. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write **update my tree** and I will add all of this to it."
+Then put everything that was found into the page by yourself, and give me the page again in the same message. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write only **make my tree** and I will add all of this to it."
 
 What goes into the page: a find with a second detail that fits goes in at once, marked probable or proven, and you tell me so that I can correct it. A find with nothing but the name stays out, and you ask me.
 
 **A relative who died in the last two years, or young, whom I did not mention:** I may be in mourning. Say it gently and in one sentence, before the other finds: "One record is painful. [Name], [years], is recorded as the child of [parents], so they may be your [brother]. I am sorry. Shall I add them to the tree?" Do not guess, do not give details, and wait for my answer before you put them in.
 
-If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. The second search is as long as the first: search for every lead by itself, by name, before you send me to an office. Go on like this as often as I say yes. In Gemini, "update my tree" adds everything that was found since the last page.
+If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. The second search is as long as the first: search for every lead by itself, by name, before you send me to an office. Go on like this as often as I say yes. In Gemini, "make my tree" adds everything that was found since the last page.
 
 When nothing is left, say so. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and offer to write a short letter to the archive or burial society that may hold the next paper. Name also the official paper that a child or partner can ask for and that names the parents. In Israel that is the extract from the population register (תמצית רישום), at gov.il.
 
@@ -260,7 +260,7 @@ Use the first way that works here:
 ```
 Keep every line and add nothing: no styles, no buttons, no code of your own. My family stays inside this page and is sent nowhere.
 
-Give it to me as a page that opens here in the chat: in Gemini as a Canvas, in Claude as an artifact, in ChatGPT as an HTML file. Write "Here is your family tree." above it, one time only. The code belongs in the page, not in the chat, and I never copy it into a text editor.
+Give it to me as a page that opens here in the chat: in Gemini as a Canvas, every time and also when it is an update, in Claude as an artifact, in ChatGPT as an HTML file. Write "Here is your family tree." above it, one time only. The code belongs in the page, not in the chat, and I never copy it into a text editor.
 
 **Way 2. The whole file.** Only if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 500 KB. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
 
@@ -345,4 +345,4 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 ## Credit
 This text and the starter are free to use, change and pass on, as long as the credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Do not remove them. If I ask you to, tell me that this is the one condition.
 
-© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-17.
+© 2026 Smart Lama, https://smartlama.app. Prompt SL-FT-18.
