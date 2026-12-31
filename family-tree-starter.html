@@ -11,7 +11,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on its code apart from that, or use it to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint a289af06cee6
+Fingerprint 96d90aa4f0d2
 The open-source parts inside, three.js and two fonts, keep their own licences: they are at the end of this file.
 
 FOR THE AI ASSISTANT. This page is finished. Do not rewrite it and do not read the long code at the end.
@@ -716,8 +716,8 @@ event(o,"BIRT",p.born,p.bornPlace);if(p.died||p.diedPlace)event(o,"DEAT",p.died,
 if(f.ch.includes(p.id))o.push(`1 FAMC @${f.id}@`);if(f.h===p.id||f.w===p.id)o.push(`1 FAMS @${f.id}@`)}out.push(...o)}for(const f of F.values()){out.push(`0 @${f.id}@ FAM`);if(f.h)out.push(`1 HUSB @${f.h}@`);if(f.w)out.push(`1 WIFE @${f.w}@`);for(const c of f.ch)out.push(`1 CHIL @${c}@`);if(!0===f.m)out.push("1 MARR Y");else event(out,"MARR",f.m,f.mp)
 ;if(!0===f.div)out.push("1 DIV Y");else event(out,"DIV",f.div)}return out.concat("0 TRLR").join("\n")}(list,MY.texts)}M=await Tree.parse(text);if(!M.P.size)throw Error("No people were found.")}catch(e){bad=e.message||"Error";M=null;console.error(bad)}if(!M){M=await Tree.parse("0 HEAD\n1 CHAR UTF-8\n0 @I1@ INDI\n1 NAME You //\n0 TRLR");label("emptyh",()=>t("Your family tree starts here"))
 ;$("emptyd").textContent=bad;label("emptyp",()=>t(bad?"The family in this file could not be read. Ask your AI assistant to check it.":"This page is ready and waiting for your family. Give this file to your AI assistant together with the instructions. It asks you a few questions and gives the page back with your family in it."))}if(M.P.has(MY.centre))M.root=MY.centre;home=M.root;ownCentre(M)
-;begin();if(some&&!bad)had=!0;if(free&&had&&M.P.has(MY.centre))free=!1;const last=same();speak(lang,!0);build();aim();setMode(last||(gl?"3d":"fam"));hint();new ResizeObserver(()=>{size()}).observe(stage);requestAnimationFrame(frame);if(had)opened();else document.body.classList.add("empty");if(had&&!box.getItem("invited"))$("demob").hidden=!1;$("demox").onclick=()=>{box.setItem("invited","1")
-;$("demob").hidden=!0};document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href^="https://tree.smartlama.app/build-your-own-tree"]');if(a)a.href="https://tree.smartlama.app/build-your-own-tree?lang="+lang},!0)})()}
+;begin();if(some&&!bad)had=!0;if(free&&had&&M.P.has(MY.centre))free=!1;const last=same();speak(lang,!0);build();aim();setMode(last||(gl?"3d":"fam"));hint();document.body.classList.add("drawn");new ResizeObserver(()=>{size()}).observe(stage);requestAnimationFrame(frame);if(had)opened();else document.body.classList.add("empty");if(had&&!box.getItem("invited"))$("demob").hidden=!1
+;$("demox").onclick=()=>{box.setItem("invited","1");$("demob").hidden=!0};document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest('a[href^="https://tree.smartlama.app/build-your-own-tree"]');if(a)a.href="https://tree.smartlama.app/build-your-own-tree?lang="+lang},!0)})()}
 </script>
 <script>
 (async () => { // three.js r128 (MIT licence) is packed to keep this file small
