@@ -258,7 +258,7 @@ $('go').onclick = async () => { const text = 'MY FAMILY\n' + [...document.queryS
 
 # Part 2. Making the page
 
-The page already exists. It was made by Smart Lama, with 3D, Family, Ancestors, List and a card for each person. It has no family in it. You only put my family into it, so do not design or write a page of your own.
+The page already exists. It was made by Smart Lama, with 3D, Family, Tree, List and a card for each person. It has no family in it. You only put my family into it, so do not design or write a page of your own.
 
 ### Get the page
 Use the first way that works here:
@@ -347,9 +347,9 @@ The first time, end with the question from step 5, "Shall I now search online…
 
 ### Only if both ways fail
 Use this only when both ways really failed. Say so first, in one sentence: "I could not load the finished tree, so I made a simpler page." Build one HTML file that needs nothing from the internet:
-- At the top: the name of the tree, a search box, and four buttons: **Family**, **Ancestors**, **List**, **3D**.
+- At the top: the name of the tree, a search box, and four buttons: **Family**, **Tree**, **List**, **3D**.
 - **Family** opens first: one person in a large light box, their partner beside them, parents and grandparents above, children and then brothers and sisters below. Thin lines join them. Tapping anybody puts them in the middle.
-- **Ancestors**: the same person at one side, and each generation of parents in the next column, joined by lines.
+- **Tree**: the same person in the middle column, each generation of parents in the next columns on one side, children and grandchildren on the other, joined by lines.
 - **List**: everybody by family name, with years and how they are related to the person in the middle.
 - **3D**: the generations as rings, one above the other, squares for men and circles for women, joined by lines, that can be turned and zoomed. Leave this one out if you cannot make it work well.
 - Tapping the person in the middle opens a card: names, dates and places, work, story, parents, partner, children, sources, photos.
@@ -362,4 +362,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-27.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-28.
