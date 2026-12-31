@@ -4,7 +4,7 @@ A free, empty family tree page by [Smart Lama](https://smartlama.app), made to b
 
 - `family-tree.js`: the whole page as one script. A small HTML page holds the family and loads it.
 - `family-tree-starter.html`: the same page as one file that also works without the internet.
-- `guide.txt`: the instructions for the AI assistant.
+- `guide.txt`: the instructions for the AI assistant. `tree.txt` and `search.txt` are its parts, which it opens one at a time.
 
 See an [example with an invented family](https://tree.smartlama.app/demo-tree), or [build your own](https://tree.smartlama.app/build-your-own-tree).
 
