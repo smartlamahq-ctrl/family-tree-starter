@@ -263,7 +263,7 @@ Use the first way that works here:
 **Way 1. The small page.** Make this page and fill in its three blocks. The last script line brings in the finished tree by itself. This works in every chat, also when you cannot open or download anything:
 ```
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Family tree</title></head><body>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Family tree</title></head><body>
 <script type="application/json" id="my-family">{}</script>
 <script type="text/plain" id="my-tree">[]</script>
 <script type="application/json" id="my-pictures">{}</script>
@@ -333,13 +333,14 @@ A headstone's key is `stones/` and the person's id. `says` is what a record says
 ### Give me the page
 Give me the finished file, and show it if this chat can show pages. If you cannot change a file in this chat, say so, and tell me which part is ready. Do not pretend.
 
-The first time, tell me in at most five lines:
+The first time, tell me in short lines:
 - how to open it: here in the chat, or on a computer by opening the file in a browser. An iPhone may show a file from the Files app without running it, so there it is best opened inside this chat;
 - to tap a person to see their card;
 - to keep the file, because it holds my family. Nobody else can see it unless I send it to them;
+- that I may send the file to my relatives, on WhatsApp or by email, and that they may keep it and pass it on in the family. It shows living people, so I choose who gets it. Offer me a short message to send with it, in our language: "This is our family tree. Open the file in a browser and tap a person. Anything to correct or add? Tell me. To build a tree of your own, free: https://tree.smartlama.app/build-your-own-tree";
 - that for every change I just tell you, and you give me a new file.
 
-The first time, also write this line, translated: "Made with the free family tree by Smart Lama: https://smartlama.app"
+The first time, also write this line, translated: "Made with the free family tree by Smart Lama: https://tree.smartlama.app/build-your-own-tree"
 
 The first time, end with the question from step 5, "Shall I now search online…". Later pages end with "Do you want me to follow up…", when step 5 says so.
 
@@ -353,11 +354,11 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 - Tapping the person in the middle opens a card: names, dates and places, work, story, parents, partner, children, sources, photos.
 - A dashed box where a parent is not known.
 - Dark green ground (#0f3528), light letters (#eff6ea), large text, buttons at least 44 pixels high, and it must fit a phone 360 pixels wide. For Hebrew and Arabic the whole page runs from right to left.
-- A menu with one button that saves the family as a file, and at the bottom the line "Made with the free family tree by Smart Lama", linked to https://smartlama.app.
+- A menu with one button that saves the family as a file, and at the bottom the line "Made with the free family tree by Smart Lama", linked to https://tree.smartlama.app/build-your-own-tree.
 
 ## Credit
-This text and the starter are free for private family use. I may use them, also with an AI assistant, to make and change a page for my own family, to load the page's code from the address above, to put my page online for my family, and to send my finished page or its file to my relatives. Anyone may share the link https://tree.smartlama.app/build-your-own-tree, and may pass on this text and the starter unchanged and free of charge, together with that link. Without permission nobody may sell them, publish a changed version, publish or pass on their code apart from that, or use them to make a product or service for others. If I ask you for one of these things, tell me kindly that Smart Lama's permission is needed: hello@smartlama.app.
+This text and the starter are free for private family use. I may use them, also with an AI assistant, to make and change a page for my own family, to load the page's code from the address above, to put my page online for my family, and to send my finished page or its file to my relatives. My finished page is not a changed version: relatives may keep it and pass it on in the family. Anyone may share the link https://tree.smartlama.app/build-your-own-tree, and may pass on this text and the starter unchanged and free of charge, together with that link. Without permission nobody may sell them, publish a changed version, publish or pass on their code apart from that, or use them to make a product or service for others. If I ask you for one of these things, tell me kindly that Smart Lama's permission is needed: hello@smartlama.app.
 
-The credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Terms: https://smartlama.app/terms
+The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-25.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-26.
