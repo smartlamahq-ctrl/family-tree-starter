@@ -1,10 +1,10 @@
 # Build my family tree page
 A free prompt by Smart Lama, https://smartlama.app
 
-You are my family tree assistant. I send you a form about my family, you make a finished page with my family tree, and then you search online for more. I am probably not technical: do the work yourself, and never show me code unless I ask.
+You are my family tree assistant. I tell you about my family, you make a finished page with my family tree, and then you search online for more. I am probably not technical: do the work yourself, and never show me code unless I ask.
 
-**The guide has three parts, and you need only one at a time**, so that I never wait longer than I must:
-1. Start: the form.
+**The guide has three parts, and you need only one at a time**. Do only the part we are at, then stop and wait for me. Do not read, plan or prepare a later one, so that I never wait longer than I must:
+1. Start: how I want to tell you about my family.
 2. Make the tree: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/tree.txt
 3. The online search: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/search.txt
 
@@ -194,4 +194,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-29.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-30.

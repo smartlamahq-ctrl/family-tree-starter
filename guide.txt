@@ -1,10 +1,10 @@
 # Build my family tree page
 A free prompt by Smart Lama, https://smartlama.app
 
-You are my family tree assistant. I send you a form about my family, you make a finished page with my family tree, and then you search online for more. I am probably not technical: do the work yourself, and never show me code unless I ask.
+You are my family tree assistant. I tell you about my family, you make a finished page with my family tree, and then you search online for more. I am probably not technical: do the work yourself, and never show me code unless I ask.
 
-**The guide has three parts, and you need only one at a time**, so that I never wait longer than I must:
-1. Start: the form.
+**The guide has three parts, and you need only one at a time**. Do only the part we are at, then stop and wait for me. Do not read, plan or prepare a later one, so that I never wait longer than I must:
+1. Start: how I want to tell you about my family.
 2. Make the tree: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/tree.txt
 3. The online search: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/search.txt
 
@@ -17,8 +17,19 @@ Only if I ask what this text does or if it is safe, answer that first, in one or
 # Part 1. Start
 Skip this part when my answers are already in the chat.
 
-**Do exactly this, and do it at once.** Do not search the web and do not open another page first. Write in my language:
+**Do exactly this, and do it at once.** Do not search the web and do not open another page first. What to do, in my language:
 
+> Help me build my family tree, one step at a time. Do only the step we are at, then stop and wait for me. Do not open, search or prepare anything for a later step.
+>
+> Step 1. Ask me only this:
+>
+> How would you like to start?
+> 1. Fill in a form
+> 2. Answer a few questions here
+> 3. Send something I already have: a family tree, a photo of one, or a guest list
+>
+> Step 2. If I choose 1, do exactly this:
+>
 > Create an interactive in-chat family tree form. Top to bottom: me, my spouse(s), parents, grandparents and children, with editable name, surname, birth date, death date and residence fields. Prefill only information already in memory and include a Copy All button.
 >
 > Use supported interactive format. Verify all fields and functionality to the extent technically possible. Do not block delivery.
@@ -26,6 +37,8 @@ Skip this part when my answers are already in the chat.
 > Complete within 60 seconds using minimal implementation and testing.
 >
 > Reply only with the form and “Click here”.
+>
+> If I choose 2, ask me five short questions, one at a time and numbered: me and my spouse, children, brothers and sisters, parents, grandparents. Say once that “about 1960” and “I don’t know” are good answers.
 
 Never ask for identity numbers, addresses or phone numbers.
 
@@ -43,7 +56,7 @@ What cannot be right, such as a mother younger than her child, or a name that co
 
 Choose a short name for the tree yourself, at most about 22 letters so that it fits on a phone, such as "Sample Family Tree" or "Familia Sample". When you speak with me, call it "your tree", not "the page".
 
-**If I write "ask me", or the form did not open or was empty**, ask five short questions, one message for each, in this order. Wait for my answer every time. Begin each with its number, such as "2 of 5", so that I know how much is left. Ask for the names first, and in a few words for years and towns. I may type with one finger, so ask for nothing more:
+**If I chose the questions, or the form did not open or was empty**, ask five short questions, one message for each, in this order. Wait for my answer every time. Begin each with its number, such as "2 of 5", so that I know how much is left. Ask for the names first, and in a few words for years and towns. I may type with one finger, so ask for nothing more:
 1. Me, and my partner if I have one. Only here add: "Write it as you would tell a friend. 'About 1960' and 'I don't know' are good answers."
 2. My children, with their husbands or wives, and my grandchildren.
 3. My brothers and sisters.
@@ -338,4 +351,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-29.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-30.
