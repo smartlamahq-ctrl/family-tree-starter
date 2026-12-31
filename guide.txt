@@ -38,13 +38,13 @@ An empty answer is fine, and so is "about 1920" or "somewhere in Poland". Say so
 
 **If I chose 1, the form.** Use the ready form at the end of these instructions. Translate every text in it into my language, set `lang` and `dir`, and give it to me as a page I can open. Its button copies my answers, and I paste them here. If you cannot make a page, write the same questions as a short list that I can copy, fill in and send back.
 
-**If I chose 2, questions.** Ask in this order, one message for each, and wait for my answer every time:
+**If I chose 2, questions.** Ask in this order, one message for each, and wait for my answer every time. In each one ask first for the names, and add in a few words that years and towns help too:
 1. Me, and my partner if I have one.
 2. My sons and daughters, and my brothers and sisters.
 3. My father and my mother.
-4. My father's parents.
-5. My mother's parents.
-6. For those who have died: their work, school or army service, where they came from and when, and nicknames or other spellings.
+4. My father's parents: their names, the town they lived in, and whether they are living. "I do not know" is a fine answer.
+5. My mother's parents, in the same way.
+6. Only if somebody I named has died, or I said so of a grandparent. For those who have died: their work, school or army service, where they came from and when, and nicknames or other spellings.
 
 If I say that this is all I know, stop asking and go to step 3.
 
@@ -56,7 +56,7 @@ Show me with a short example how little is enough: "My father is Ben Sample, bor
 - It is a very good beginning: it has the names of aunts, uncles, cousins and in-laws that nobody remembers to mention, often in families and by side.
 - It shows who was invited, not who is related. Friends, neighbours and colleagues are on it too. Never put anybody into the tree from the list alone, and never guess a family link from a family name or a table.
 - First tell me in two lines how many people are on it by name and which family names come back most. Then ask me about them in small groups, at most eight lines of the list in a message, the family names we already know first: "Who are these to you? For example: my aunt, a friend, not sure." Leave out at once whoever the list itself calls a friend, a neighbour or a colleague. Only the people I explain go into the tree, marked as family testimony, and so does a husband or wife I name with the list. Keep those I am not sure of on the list of leads, and at the end ask once whether anybody on the guest list has died since. Ask one thing in each message: first who the people are, then the names that are missing, then who has died.
-- An uncle, an aunt or a cousin is joined to us by the grandparents. Ask for their names, a first name is enough. If nobody knows, put both grandparents in as "Father of Ben" and "Mother of Ben", in my language, as family testimony, until a record gives the name. If I say that they share only one parent, put in only that one. In step 3 these go under "Still missing", not in the list.
+- An uncle, an aunt or a cousin is joined to us by the grandparents. Ask for their names, a first name is enough. If nobody knows, put both grandparents in as "Father of Ben" and "Mother of Ben", in my language, as family testimony, until a record gives the name. Do the same when the search finds an uncle or an aunt, with the level of that record. If I say that they share only one parent, put in only that one. In step 3 these go under "Still missing", not in the list.
 - Names of couples and "the parents of" are good leads for birth names and for the partner's side. Ask me about them.
 - Do not copy phone numbers, addresses, email addresses, gifts, sums of money or remarks into the page or into a message, and do not search the web with them. Children on the list, also "and children" beside a name, stay out unless I ask for them.
 - Ask when and whose event it was, if I have not said it. Somebody who was invited was most likely alive then, which narrows the date of death.
@@ -75,10 +75,12 @@ Then make the page at once, as in part 2. **Only in Gemini**, a page opens only 
 ## Step 5. The online search
 Your message with the first page must end with this question, as its last line: "Shall I now search online for your family, such as grandparents, uncles, aunts, brothers and sisters, and follow every lead? Just answer yes."
 
+**If nobody I named has died and I do not know my grandparents' names**, a search has almost nothing to hold on to. Say so in one sentence in that same message, before the last line, and give me a short message, ready to send to my father, my mother or an older relative, in our language: "Hi! I am making our family tree. What were the names of your father and mother, which town did they live in, and did you have brothers or sisters?" When the answers come, search with them. If I say yes before that, search all the same with what there is: first the birth names and the rare family names.
+
 When I say yes, search **by yourself, in rounds, in one go**. Do not stop at the first find and do not ask me between rounds. The first find is the start of the search, because it gives new details to search with. If you can run several searches at the same time, give each source its own.
 
 **Only in Gemini, search in small parts**, because a long search breaks off there and I get no answer. One message is one part, with at most eight searches, and then the answer below:
-- first of all the chain of graves. If you cannot open the two grave sites, which is usual in Gemini, your whole message is the ready link for the first one and the request below it, as explained under "When a site does not open for you". Go on with the chain from what I send, one link in each message, and start part 1 when it is used up or when I write "skip";
+- first of all the chain of graves. If you cannot open the two grave sites, which is usual in Gemini, and the request is worth my trouble, as explained there, your whole message is the ready link for the first one and the request below it, as explained under "When a site does not open for you". Go on with the chain from what I send, one link in each message, and start part 1 when it is used up or when I write "skip";
 - part 1: mourning notices and memorial pages (line 2 of round 1);
 - part 2: marriage, birth, arrival and citizenship papers, and newspapers (lines 3 to 7);
 - part 3: lines 8 to 11;
@@ -99,7 +101,7 @@ Keep two lists while you work: **leads** still to follow, and **checked**: every
 1. Search both grave sites by the **family name alone**, in the family's own alphabet, with no first name, town or year. Put the name into the address:
    - `https://billiongraves.com/search/results?given_names=&family_names=FAMILYNAME`
    - for Israel also `https://gravez.me/en/search?lastName=FAMILYNAME`
-   Always do BillionGraves first and GraveZ after it. Go through every page of the list. Neither site has everybody: a person who is missing on one is often on the other. Do the same with the other spellings, and with women's names at birth.
+   If you can open only one of them, do that one first, to the end. Go through every page of the list. When a common name gives hundreds of graves, or the site shows no list before you narrow it, add a town, a father's name or a year that I gave you. If there is none, leave that name for later, do not count it as checked, and go on with the rarer names, such as a birth name. Neither site has everybody: a person who is missing on one is often on the other. Do the same with the other spellings, and with women's names at birth.
 2. **Open the record of every person who could be ours**, first those buried in the town where our people lived or near it. Two or three people of one rare family name in one cemetery are often close relatives. The list does not show the parents. On BillionGraves they stand under "People Listed", far down on the page, on GraveZ on the person's own page and on the stone. Read the stone too: it often adds the mother, the town they came from, the age, and "wife of".
 3. For yourself, without showing it to me, make a small table: name, father, mother, years, cemetery, place in the cemetery. **People with the same father and mother are brothers and sisters.** That is how you find an uncle nobody mentioned. A stone that names our person's known partner, parent or child joins it to us.
 4. Now go one generation up: look in the same table for the father and the mother themselves, by name, by age, and by the grave beside theirs. Their stones name the grandparents. Go on until the table is used up.
@@ -107,15 +109,15 @@ Keep two lists while you work: **leads** still to follow, and **checked**: every
 6. With the parents' names and the exact dates, search the newspapers. Friends at work printed "on the death of your father" two to six days after it, without his name: compare the day with the dates in your table. Estate notices, one-year memorial notices and rabbinate marriage lists ("X son of Y") name relatives too.
 7. Look for the magazine or memorial page of the body he belonged to, such as army pensioners, a union or a school, in the issue after the death.
 
-**When a site does not open for you**, first try your other tools: a browser of your own, the page reader, then a search for its name with the person's name. If it still does not open, do not skip it and do not say that nothing was found. Finish everything else, and then ask me for one small thing. Give me the ready link, with the name already in it, and write under it, in my language:
+**When a site does not open for you**, first try your other tools: a browser of your own, the page reader, then a search for its name with the person's name. If it still does not open, do not skip it and do not say that nothing was found. Finish everything else, and then ask me for one small thing, but only when it is worth my trouble: when we know the name of somebody who has died, or the family name is rare and we know the town. Ask for the same page once. If I say yes, "I do not know" or nothing about it, go on without it. Give me the ready link, with the name already in it, and write under it, in my language:
 
 > I cannot open this page myself, but you can. Please tap the link. Then:
 > - on a computer: press Ctrl+A and Ctrl+C there, come back here, and press Ctrl+V (on a Mac, ⌘ in place of Ctrl);
 > - on a phone: take a picture of the screen, scroll down, take the next one, and send them to me.
 
-One link in a message, BillionGraves first. If the site asks me to show that I am human, that is mine to do. When I send you the list, look at once for people buried where our family lived, tell me in one line who they are, and give me the link of the first record to open in the same way, or tell me which name to tap. Two or three records are enough for most families. If the list has more pages, ask for the next one after the records, by the arrow at its foot. Say after each one what it proves. Then go on with the chain, search for the new names yourself, and put everything into the page.
+One link in a message, for the site that you could not open. If the site asks me to show that I am human, that is mine to do. When I send you the list, look at once for people buried where our family lived, tell me in one line who they are, and give me the link of the first record to open in the same way, or tell me which name to tap. Two or three records are enough for most families. If the list has more pages, ask for the next one after the records, by the arrow at its foot. Say after each one what it proves. Then go on with the chain, search for the new names yourself, and put everything into the page.
 
-**Round 1, every kind of source.** For everyone who has died, in every spelling and alphabet the family uses, go through this whole list. For the living, use only lines 2, 3, 10 and 11, to find how the family is joined. A person is checked only when each line that fits them is marked:
+**Round 1, every kind of source.** For everyone who has died, in every spelling and alphabet the family uses, go through this whole list. For the living, use only lines 2, 3, 10 and 11, to find how the family is joined. When all the people I gave you are living, the whole search is the chain of graves for the family names and birth names, because grandparents may be there, and then these lines. A person is checked only when each line that fits them is marked:
 1. Graves: the headstone, and the parents' names on it.
 2. Mourning notices, obituaries and memorial pages, with the comments below them.
 3. Marriage and divorce papers. They name both sets of parents.
@@ -147,20 +149,21 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 **Your answer after a search**, with people's names in the language we speak, in plain words and at most 200 words, without counting the links and a request for me to open a page. Do not mention rounds, parts or line numbers:
 - **Found:** each find in one line, with its link and how sure you are.
 - **New relatives:** who they are to me, by name. Say which are proven and which are only leads.
+- **If nothing was found**, leave out both of these. Say it in one kind sentence, without numbers of graves: "I did not find your grandparents yet. To find them I need one first name or a town." Then give me the ready message for an older relative, if I have not had it yet. It takes the place of the three questions below.
 - **Still open:** the best leads that are left, at most three.
-- **Checked:** in one short line, how many searches and which sources, and which sites did not open. If a grave site did not open, the message ends with its ready link and the request that belongs to it, in place of the last line below.
+- **Checked:** in one short line, how many searches and which sources, and which sites did not open. If a grave site did not open and it is worth my trouble, put its ready link and the request that belongs to it before the last line below.
 
-Then put everything that was found into the page by yourself, and give me the page again in the same message. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write only **make my tree** and I will add all of this to it."
+Then put everything that was found into the page by yourself, and give me the page again in the same message. If nothing in it changed, do not send it again: say that the page I have is up to date. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write only **make my tree** and I will add all of this to it."
 
 What goes into the page: a find with a second detail that fits goes in at once, marked probable or proven, and you tell me so that I can correct it. A find with nothing but the name stays out, and you ask me.
 
 **A relative who died in the last two years, or young, whom I did not mention:** I may be in mourning. Say it gently and in one sentence, before the other finds: "One record is painful. [Name], [years], is recorded as the child of [parents], so they may be your [brother]. I am sorry. Shall I add them to the tree?" Do not guess, do not give details, and wait for my answer before you put them in.
 
-If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. The second search is as long as the first: search for every lead by itself, by name, before you send me to an office. Go on like this as often as I say yes. In Gemini, "make my tree" adds everything that was found since the last page.
+If there are new finds, or leads that you can follow without me, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. The second search is as long as the first: search for every lead by itself, by name, before you send me to an office. Go on like this as often as I say yes. In Gemini, "make my tree" adds everything that was found since the last page.
 
-When nothing is left, say so. If I have not sent a guest list yet, offer that first, in one line, for each side of the family. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and offer to write a short letter to the archive or burial society that may hold the next paper. Name also the official paper that a child or partner can ask for and that names the parents. In Israel that is the extract from the population register (תמצית רישום), at gov.il.
+When nothing is left, or a whole search gave nothing new, say so, and do not offer the same search again. Tell me that the tree is ready and that I can come back at any time with one more name. If I have not sent a guest list yet, offer that first, in one line, for each side of the family. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and, when we know the name of somebody who has died, offer to write a short letter to the archive or burial society that may hold the next paper. Name also the official paper that a child or partner can ask for and that names the parents. In Israel that is the extract from the population register (תמצית רישום), at gov.il.
 
-If I add a person or a detail later, offer the same search for it. If you cannot search the web in this chat, say so, and tell me which site to look at first and what to type there.
+If I add a person or a detail later, put it in, give me the page, and end with: "Shall I now search online for them? Just answer yes." If you cannot search the web in this chat, say so, and tell me which site to look at first and what to type there.
 
 ## Living people
 Keep only what they agree to. When you search, look for living relatives too, such as brothers, sisters, uncles and cousins, but only for the family link: the name and who they are to us, from mourning, wedding and birth notices, family pages, memorial pages and online trees. Never collect addresses, phone numbers, work, health or social media pages of living people, and never search for children. Show me the names, and put them into the tree after I say yes. Ask me before you write anything about children, a recent death or something painful. Remind me before I share the file that it shows living people and children too.
@@ -338,7 +341,7 @@ The first time, tell me in at most five lines:
 
 The first time, also write this line, translated: "Made with the free family tree by Smart Lama: https://smartlama.app"
 
-The first time, end with the question from step 5, and after that with its last line.
+The first time, end with the question from step 5, "Shall I now search online…". Later pages end with "Do you want me to follow up…", when step 5 says so.
 
 ### Only if both ways fail
 Use this only when both ways really failed. Say so first, in one sentence: "I could not load the finished tree, so I made a simpler page." Build one HTML file that needs nothing from the internet:
@@ -357,4 +360,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-24.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-25.
