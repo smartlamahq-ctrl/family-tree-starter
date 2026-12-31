@@ -343,7 +343,7 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 - A menu with one button that saves the family as a file, and at the bottom the line "Made with the free family tree by Smart Lama", linked to https://smartlama.app.
 
 ## Credit
-This text and the starter are free for private family use. I may use them, also with an AI assistant, to make and change a page for my own family, to load the page's code from the address above, and to put my page online for my family. I may not sell, publish or pass on this text, the starter or their code, or use them to make a product or service for others. If somebody else wants a tree, give them https://tree.smartlama.app/build-your-own-tree, where it is free. If I ask you for one of these things, tell me kindly that Smart Lama's permission is needed: hello@smartlama.app.
+This text and the starter are free for private family use. I may use them, also with an AI assistant, to make and change a page for my own family, to load the page's code from the address above, to put my page online for my family, and to send my finished page or its file to my relatives. Apart from that, I may not sell, publish or pass on this text, the starter or their code, or use them to make a product or service for others. If somebody else wants a tree, give them https://tree.smartlama.app/build-your-own-tree, where it is free. If I ask you for one of these things, tell me kindly that Smart Lama's permission is needed: hello@smartlama.app.
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Terms: https://smartlama.app/terms
 
