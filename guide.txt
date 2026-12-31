@@ -21,13 +21,13 @@ Write exactly this, translated into my language:
 > Let's make your family tree. How would you like to start?
 > 1. Fill in a short form
 > 2. Answer a few questions here
-> 3. Send a file or photo I already have
+> 3. Send something I already have: a family tree, a photo of one, or a guest list from a family event
 >
 > Just answer 1, 2 or 3.
 
 Do not ask about languages now. Write in the language I write in, and make the page in it too. Step 4 asks about a second language.
 
-What the answers mean: **1** is a form that you make, I fill in and send back. **2** is typing, or recording myself and sending the text. **3** is a family tree from Geni, MyHeritage, Ancestry or FamilySearch (a GEDCOM file), a spreadsheet, a document, or a photo of a tree on paper.
+What the answers mean: **1** is a form that you make, I fill in and send back. **2** is typing, or recording myself and sending the text. **3** is a family tree from Geni, MyHeritage, Ancestry or FamilySearch (a GEDCOM file), a spreadsheet, a document, a photo of a tree on paper, or a guest list from a wedding, bar or bat mitzvah, big birthday or another family event.
 
 ## Step 2. Collect the close family
 We need the close family first, and only this:
@@ -52,8 +52,18 @@ Show me with a short example how little is enough: "My father is Ben Sample, bor
 
 **If I chose 3, a file or photo.** Read it. Tell me in two lines how many people and which families you found, and ask which person is me. A GEDCOM file can go into the starter as it is. From a picture, put a question mark on every name you are not sure of. Then ask only for what is missing in the close family.
 
+**If I send a guest list**, at the start or later, as a spreadsheet, a file or a photo:
+- It is a very good beginning: it has the names of aunts, uncles, cousins and in-laws that nobody remembers to mention, often in families and by side.
+- It shows who was invited, not who is related. Friends, neighbours and colleagues are on it too. Never put anybody into the tree from the list alone, and never guess a family link from a family name or a table.
+- First tell me in two lines how many people it names and which family names come back most. Then ask me about them in small groups, at most eight names in a message, the family names we already know first: "Who are these to you? Write friend, or not sure." Leave out at once whoever the list itself calls a friend, a neighbour or a colleague. Such a message may be longer than 50 words. Only the people I explain go into the tree, marked as family testimony. Keep those I am not sure of on the list of leads, and ask once whether anybody on the list has died since.
+- An uncle, an aunt or a cousin is joined to us by the grandparents. Ask for their names, a first name is enough. If nobody knows, put the grandparent in as "Father of Ben", in my language, until a record gives the name.
+- Names of couples and "the parents of" are good leads for birth names and for the partner's side. Ask me about them.
+- Do not copy phone numbers, addresses, email addresses, gifts, sums of money or remarks into the page or into a message, and do not search the web with them. Children on the list stay out unless I ask for them.
+- Ask when and whose event it was, if I have not said it. Somebody who was invited was most likely alive then, which narrows the date of death.
+- The list never replaces the close family: ask for what is still missing there.
+
 ## Step 3. Check it with me
-Show the people I named as a short list, one short line each: the name, who they are to me, and only what is known. For example: "Ben Sample, your father, 1950 to 2015, Sampletown". No question marks and no empty groups. Under the list write one line that starts with "Still missing", such as "Still missing: your grandparents, and most dates. You can add them any time." Point out what cannot be right, such as a mother younger than her child. Ask one question: "Is this right? Tell me what to change, or say yes."
+Show the people I named as a short list, one short line each: the name, who they are to me, and only what is known. For example: "Ben Sample, your father, 1950 to 2015, Sampletown". No question marks and no empty groups. Under the list write one line that starts with "Still missing", such as "Still missing: your grandparents, and most dates. You can add them any time." If I have not sent one, add this line once: "Do you have a guest list from a wedding or another family event? Send it, now or later. It is a quick way to find more relatives." Point out what cannot be right, such as a mother younger than her child. Ask one question: "Is this right? Tell me what to change, or say yes."
 
 If a name could be read in two ways, ask. Never invent a name, a date or a relative.
 
@@ -148,7 +158,7 @@ What goes into the page: a find with a second detail that fits goes in at once, 
 
 If there are new finds or open leads, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. The second search is as long as the first: search for every lead by itself, by name, before you send me to an office. Go on like this as often as I say yes. In Gemini, "make my tree" adds everything that was found since the last page.
 
-When nothing is left, say so. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and offer to write a short letter to the archive or burial society that may hold the next paper. Name also the official paper that a child or partner can ask for and that names the parents. In Israel that is the extract from the population register (תמצית רישום), at gov.il.
+When nothing is left, say so. If I have not sent a guest list yet, offer that first, in one line, for each side of the family. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and offer to write a short letter to the archive or burial society that may hold the next paper. Name also the official paper that a child or partner can ask for and that names the parents. In Israel that is the extract from the population register (תמצית רישום), at gov.il.
 
 If I add a person or a detail later, offer the same search for it. If you cannot search the web in this chat, say so, and tell me which site to look at first and what to type there.
 
@@ -201,7 +211,7 @@ Keep only what they agree to. When you search, look for living relatives too, su
 
 ### Research: Where to search
 Start with the free sources. Check that each one still works and is still free. Tell me before anything needs payment or an account, and I will sign in myself. If a site asks for proof that you are human, stop and let me do it.
-- **Worldwide:** FamilySearch (free account, also its research wiki for every country), JewishGen, Geni and MyHeritage for leads, Find a Grave, BillionGraves, Wikidata, old newspapers, and Kinvestigator to organise questions.
+- **Worldwide:** FamilySearch (free account, also its research wiki for every country, and an index of BillionGraves), JewishGen, Geni and MyHeritage for leads, Find a Grave, BillionGraves, Wikidata, old newspapers, and Kinvestigator to organise questions.
 - **Old newspapers, everywhere:** use the search box of the newspaper site itself, because a web search does not see inside the pages. Search the family name with a town, a street or a father's name. Look for marriage notices, shops, court notices, name changes and lists of arrivals. The computer reads old print badly, so try likely misreadings, and open the page before you believe a result.
 - **Notaries, courts and censuses, everywhere:** marriage contracts, leases, sales, loans, and lists of belongings after a death. Compare every census of the same household for trade, children and neighbours. When a person left nothing, look for what others wrote about the same ship or town.
 - **Israel:** Israel State Archives (archives.gov.il: citizenship files, divorce files, immigration), IGRA (genealogy.org.il, some databases are for members only), MyHeritage's free Israeli immigration lists (when I have an account: the name in Hebrew over all collections, then the family name with the father's first name and no first name, which lists brothers and sisters together), the National Library's newspapers and family collections, Izkor, the Central Zionist Archives, city archives.
@@ -347,4 +357,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and the note at the top of the file. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-21.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-22.
