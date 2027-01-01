@@ -90,7 +90,7 @@ Use the first way that works here:
 ```
 Keep every line and add nothing: no styles, no buttons, no code of your own. My family stays inside this page and is sent nowhere.
 
-Give it to me as a page that opens here in the chat: in Gemini as a Canvas, every time and also when it is an update, in Claude as an artifact, in ChatGPT as an interactive page in the chat, in the same supported format as the form was. **In Muse** it is the other way round: deliver the tree as a standalone page, not an in-chat card. Before sending it, open it yourself and confirm people's names are visible. If only the loading line shows, do not send it and do not substitute another design; fix the delivery first. A file alone is not enough in ChatGPT: an iPhone opens it without running it, and I would see an empty page. The code belongs in the page, not in the chat, and I never copy it into a text editor.
+Give it to me as a page that opens here in the chat: in Gemini as a Canvas, every time and also when it is an update, in Claude as an artifact, in Muse as a private Space, in ChatGPT as an interactive page in the chat, in the same supported format as the form was. A file alone is not enough in ChatGPT: an iPhone opens it without running it, and I would see an empty page. The code belongs in the page, not in the chat, and I never copy it into a text editor.
 
 **Way 2. The whole file.** Only if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 500 KB. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
 
@@ -302,6 +302,7 @@ Keep only what they agree to. When you search, look for living relatives too, su
 - Read the whole page and copy it, not only our line. Mark words you cannot read, and say what the page does not prove. Check the calendar of the time and place: Hebrew, Julian and Hijri dates, or a year that did not begin in January.
 - Look at everyone in a record: witnesses, people who vouched for ours, neighbours, fellow passengers, the notary, the landlord. Search them too. Another person with our family name is a lead, not proof. Compare numbers too: the same passport or file number in two papers can prove that two names belong to one person.
 - Follow the place too. Go through the register of the town and of the villages nearby, also when it has no index. Note the archive, the reference and the page or picture number, so that anyone can find the page again.
+- Search births by the mother's name at birth too, in every misspelling: this finds the husbands and children of daughters. The person who reported a death is often a relative: search that name in the census and in the registers.
 - Search by address too, when a census or register allows it. Read everyone in the same house, in every year, not only our surname. Neighbours often prove to be brothers, in-laws or the family of a later partner. Then open the original page, because an index can shift a column and give a wrong house, age or relation.
 - Search inside books, not only for titles: the full-text search of the Internet Archive, HathiTrust, Google Books and Gallica, and the memorial books at JewishGen. Add a town or another rare word to the name. When a book shows an old spelling, take it back to the archive's own index.
 - When a line is stuck, go sideways: brothers, sisters, cousins and their graves. Search a cemetery by family name with the father's name, and read the whole list of a small cemetery. Before you follow a person who vouched for ours, check whether they were an official who vouched for many.
@@ -353,4 +354,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-34.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-36.

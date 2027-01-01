@@ -62,7 +62,7 @@ Use the first way that works here:
 ```
 Keep every line and add nothing: no styles, no buttons, no code of your own. My family stays inside this page and is sent nowhere.
 
-Give it to me as a page that opens here in the chat: in Gemini as a Canvas, every time and also when it is an update, in Claude as an artifact, in ChatGPT as an interactive page in the chat, in the same supported format as the form was. **In Muse** it is the other way round: deliver the tree as a standalone page, not an in-chat card. Before sending it, open it yourself and confirm people's names are visible. If only the loading line shows, do not send it and do not substitute another design; fix the delivery first. A file alone is not enough in ChatGPT: an iPhone opens it without running it, and I would see an empty page. The code belongs in the page, not in the chat, and I never copy it into a text editor.
+Give it to me as a page that opens here in the chat: in Gemini as a Canvas, every time and also when it is an update, in Claude as an artifact, in Muse as a private Space, in ChatGPT as an interactive page in the chat, in the same supported format as the form was. A file alone is not enough in ChatGPT: an iPhone opens it without running it, and I would see an empty page. The code belongs in the page, not in the chat, and I never copy it into a text editor.
 
 **Way 2. The whole file.** Only if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 500 KB. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
 
@@ -148,4 +148,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-34.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-36.
