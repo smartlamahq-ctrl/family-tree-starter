@@ -140,6 +140,8 @@ Keep only what they agree to. When you search, look for living relatives too, su
 - Convert Hebrew dates carefully: the day starts at sunset, so the date may be one day off.
 - Town and country names change. Record the name at the time and today's name.
 - Ages in old records are often rounded. A difference of two to five years is normal.
+- A source counts as read only when you looked at every page and every picture of it, captions too. A text search misses scanned pages, so never say "it is not mentioned" after a search alone. If you read only part, say which part is left.
+- Go back to what did not open. Some archives drop out for a few minutes only, so try again later the same day and in the next round before you write "not available".
 - Read the whole page and copy it, not only our line. Mark words you cannot read, and say what the page does not prove. Check the calendar of the time and place: Hebrew, Julian and Hijri dates, or a year that did not begin in January.
 - Look at everyone in a record: witnesses, people who vouched for ours, neighbours, fellow passengers, the notary, the landlord. Search them too. Another person with our family name is a lead, not proof. Compare numbers too: the same passport or file number in two papers can prove that two names belong to one person.
 - Follow the place too. Go through the register of the town and of the villages nearby, also when it has no index. Note the archive, the reference and the page or picture number, so that anyone can find the page again.
@@ -194,4 +196,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-30.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-31.
