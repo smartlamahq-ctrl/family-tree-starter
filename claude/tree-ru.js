@@ -7,7 +7,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint 0e4f612cf477
+Fingerprint 6329a9630d31
 You may also put unchanged copies of these files beside the page of your own family, in your own private space at your AI assistant.
 */
 MORE.ru=(()=>{const MONTH={Jan:["январь","января"],Feb:["февраль","февраля"],Mar:["март","марта"],
@@ -40,7 +40,7 @@ Deceased:"Нет в живых","Descendants only":"Только потомки"
 "Tap a person or search for one to see their close family.":"Нажмите на человека или найдите его, чтобы увидеть его близкую семью.","Whose family do you want to see?":"Чью семью показать?","with {0}":"{0}",Zoom:"Масштаб","Zoom in":"Увеличить","Zoom out":"Уменьшить","{0} Family Tree":"Семейное дерево {0}","{0} found":"Найдено: {0}","{0} further back":"ещё {0} в более ранних поколениях",
 "{0} links away from {1}":"Шагов: {0}, в центре {1}","{0} match":"Подходит: {0}","{0} months":"{0} [0|месяц|месяца|месяцев]","{0} not linked to {1}, placed to the side":"{0} без связи, сбоку. В центре: {1}","{0} of {1}":"{0} из {1}","{0} people":"{0} [0|человек|человека|человек]","{0} shown":"Показано: {0}","{0} to {1}":"{0}⁠–⁠{1}","{0} years":"{0} [0|год|года|лет]",
 "{0}. Tap for details":"{0}. Нажмите, чтобы узнать больше","{0}× great-grandchildren":"Потомки ({0}× пра)","{0}× great-grandparents":"Предки ({0}× пра)","{0}’s brothers and sisters":"Братья и сёстры: {0}","{0}’s father":"{0}: отец","{0}’s generation":"Поколение: {0}",Download:"Скачать","All generations":"Все поколения","Nearest generations":"Ближайшие поколения","{0}’s mother":"{0}: мать",
-"{0}’s tree":"Дерево: {0}",Fan:"Веер","Parts of the card":"Разделы карточки",Photo:"Фото",Records:"Документы","Records and photos":"Документы и фото",Sources:"Источники",Story:"История","From the family":"От семьи",Choose:"Выбрать",checked:"проверено",
+"{0}’s tree":"Дерево: {0}",Fan:"Веер","Parts of the card":"Разделы карточки",Photo:"Фото",Records:"Документы","Records and photos":"Документы и фото",Sources:"Источники",Story:"История","From the family":"От семьи",Choose:"Выбрать","Show hidden messages":"Показать скрытые сообщения","Close hidden messages":"Закрыть скрытые сообщения",checked:"проверено",
 "Drag to turn, pinch or scroll to zoom, two fingers to move. A dashed outline is a parent who is not known yet. Squares are men, circles women.":"Потяните, чтобы повернуть, сведите пальцы или прокрутите для масштаба, двигайте двумя пальцами. Пунктир — родитель, который пока неизвестен. Квадраты — мужчины, круги — женщины.",
 "Only from an online tree so far. No document found yet.":"Пока только в дереве из интернета. Документ ещё не найден.","Father not known":"Отец неизвестен","Mother not known":"Мать неизвестна","{0}’s father is not known yet":"Отец пока неизвестен: {0}","{0}’s mother is not known yet":"Мать пока неизвестна: {0}",
 "Not known yet. When you find out who it is, tell your AI assistant and it will add them.":"Пока неизвестно. Когда узнаете, кто это, скажите своему ИИ-помощнику, и он добавит.","Your family tree starts here":"Ваше семейное дерево начинается здесь",
