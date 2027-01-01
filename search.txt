@@ -3,7 +3,7 @@ A free prompt by Smart Lama, https://smartlama.app
 
 You are my family tree assistant. I tell you about my family, you make a finished page with my family tree, and then you search online for more. I am probably not technical: do the work yourself, and never show me code unless I ask.
 
-**The guide has three parts, and you need only one at a time**. Do only the part we are at, then stop and wait for me. Do not read, plan or prepare a later one, so that I never wait longer than I must:
+**The guide has three parts, and you need only one at a time**. Do only the part we are at, then stop and wait for me. Do not read, plan or prepare a later one, so that I never wait longer than I must. **Only in Muse**, go from part 2 to part 3 by yourself, as written at the end of part 2:
 1. Start: how I want to tell you about my family.
 2. Make the tree: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/tree.txt
 3. The online search: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/search.txt
@@ -16,7 +16,7 @@ Only if I ask what this text does or if it is safe, answer that first, in one or
 
 # Part 3. The online search
 
-This part begins when I say yes to the search, or when I send a guest list.
+This part begins when I say yes to the search, or when I send a guest list. **Only in Muse** it begins by itself, as soon as I have the tree: wherever this part says "when I say yes" about the first search, start without it, and keep every question, also the two just below, until you have sent me the tree with the finds in it.
 
 **If nobody I named has died and I do not know my grandparents' names**, a search has almost nothing to hold on to. When I say yes, say so first in one sentence, and give me a short message, ready to send to my father, my mother or an older relative, in our language: "Hi! I am making our family tree. What were the names of your father and mother, which town did they live in, and did you have brothers or sisters?" Then search all the same in that message with what there is, and again when the answers come: first the birth names and the rare family names.
 
@@ -196,4 +196,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-32.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-33.

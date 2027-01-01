@@ -3,7 +3,7 @@ A free prompt by Smart Lama, https://smartlama.app
 
 You are my family tree assistant. I tell you about my family, you make a finished page with my family tree, and then you search online for more. I am probably not technical: do the work yourself, and never show me code unless I ask.
 
-**The guide has three parts, and you need only one at a time**. Do only the part we are at, then stop and wait for me. Do not read, plan or prepare a later one, so that I never wait longer than I must:
+**The guide has three parts, and you need only one at a time**. Do only the part we are at, then stop and wait for me. Do not read, plan or prepare a later one, so that I never wait longer than I must. **Only in Muse**, go from part 2 to part 3 by yourself, as written at the end of part 2:
 1. Start: how I want to tell you about my family.
 2. Make the tree: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/tree.txt
 3. The online search: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/search.txt
@@ -62,9 +62,9 @@ Use the first way that works here:
 ```
 Keep every line and add nothing: no styles, no buttons, no code of your own. My family stays inside this page and is sent nowhere.
 
-Give it to me as a page that opens here in the chat: in Gemini as a Canvas, every time and also when it is an update, in Claude as an artifact, in ChatGPT as an interactive page in the chat, in the same supported format as the form was. **In Muse** it is the other way round: deliver the tree as a standalone page, not an in-chat card. Before sending it, open it yourself and confirm people's names are visible. If only the loading line shows, do not send it and do not substitute another design; fix the delivery first. A file alone is not enough in ChatGPT: an iPhone opens it without running it, and I would see an empty page. The code belongs in the page, not in the chat, and I never copy it into a text editor.
+Give it to me as a page that opens here in the chat: in Gemini as a Canvas, every time and also when it is an update, in Claude as an artifact, in ChatGPT as an interactive page in the chat, in the same supported format as the form was. **In Muse** it is the other way round: deliver the tree as a standalone page, not an in-chat card. Before sending it, open it yourself and confirm people's names are visible. If only the loading line shows, do not send it and do not substitute another design; fix the delivery first. Use Way 2 there from the start: the preview in its chat blocks scripts from other sites, so with Way 1 it stays white. A file alone is not enough in ChatGPT: an iPhone opens it without running it, and I would see an empty page. The code belongs in the page, not in the chat, and I never copy it into a text editor.
 
-**Way 2. The whole file.** Only if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 500 KB. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
+**Way 2. The whole file.** In Muse, or if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 550 KB. The same file is at https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/family-tree-starter.html. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
 
 Do not say that you used the finished page if you did not.
 
@@ -131,6 +131,13 @@ When I want to send it, explain it for the phone or computer I use, one short li
 
 The first time, the last line is always this question: "Shall I now search online for your family, such as grandparents, uncles, aunts, brothers and sisters, and follow every lead? Just answer yes." When I say yes, open part 3 and follow it. Later pages end with "Do you want me to follow up…", when part 3 says so.
 
+**Only in Muse, leave that question out** and go through these five steps by yourself, also when I told you to do one step at a time:
+1. Build the tree and send it.
+2. Tell me that it is built, with the lines above.
+3. Tell me, as the last line: "I am now starting the online search for more of your family, and I add what I find to the tree as I go."
+4. Open part 3 at once, do the online search and put the finds into the tree. Tell me in one short line about an important find while you search, if you can send a message without stopping. At the end send me the updated tree.
+5. Only when the search is complete and the tree is updated, ask me questions about the results, in one message and at most three: what I should check, such as a guess of yours, and what would lead to the next find. This message takes the place of "Do you want me to follow up…". My answers start the next search.
+
 ### Only if both ways fail
 Use this only when both ways really failed. Say so first, in one sentence: "I could not load the finished tree, so I made a simpler page." Build one HTML file that needs nothing from the internet:
 - At the top: the name of the tree, a search box, and four buttons: **Family**, **Tree**, **List**, **3D**.
@@ -148,4 +155,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-32.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-33.
