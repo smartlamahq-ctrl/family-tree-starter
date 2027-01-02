@@ -89,7 +89,7 @@ Do not test the page in a browser and do not wait for its 3D view: your workspac
 <script type="application/json" id="my-family">{}</script>
 <script type="text/plain" id="my-tree">[]</script>
 <script type="application/json" id="my-pictures">{}</script>
-<script src="https://cdn.jsdelivr.net/gh/smartlamahq-ctrl/family-tree-starter@main/trial/family-tree.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/smartlamahq-ctrl/family-tree-starter@fd6340273cf2359e6f0865e67dbadb0ed1a6372e/trial/family-tree.js"></script>
 <p>The family tree is loading.</p>
 </body></html>
 ```

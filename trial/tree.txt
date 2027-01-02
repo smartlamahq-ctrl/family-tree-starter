@@ -56,7 +56,7 @@ Use the first way that works here:
 <script type="application/json" id="my-family">{}</script>
 <script type="text/plain" id="my-tree">[]</script>
 <script type="application/json" id="my-pictures">{}</script>
-<script src="https://cdn.jsdelivr.net/gh/smartlamahq-ctrl/family-tree-starter@main/trial/family-tree.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/smartlamahq-ctrl/family-tree-starter@fd6340273cf2359e6f0865e67dbadb0ed1a6372e/trial/family-tree.js"></script>
 <p>The family tree is loading. If this line stays, save this page and open it in a browser.</p>
 </body></html>
 ```
