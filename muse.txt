@@ -49,9 +49,9 @@ The page already exists. It was made by Smart Lama, with 3D, Family, Tree, List 
 ### In Muse: the ready Space
 A Space that keeps what I change is a small app, and its files are ready. Use them, and write no files of your own. They are at https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/muse/ and are named `App.tsx`, `tree-data.ts`, `family-tree-script.ts`, `theme.css`, `actions.ts`, `schema.ts` and `tree_store.sql`.
 
-1. Create the Space as an app with storage.
+1. Create a new Space as an app with storage, also when I already have a Space for my tree: a plain Space cannot be turned into one that keeps changes.
 2. Copy the files unchanged: `App.tsx`, `tree-data.ts`, `family-tree-script.ts` and `theme.css` into `client/src`, `actions.ts` and `schema.ts` into `server/src`, and add the table of `tree_store.sql` as the Space's next migration. Keep the Space's own `main.tsx`, `api.ts` and `index.html`, with my family name as the title. `family-tree-script.ts` is the whole Smart Lama program, about 700 KB: save it as it comes, and do not read, shorten or rewrite it.
-3. Fill only the three texts at the top of `tree-data.ts` with my family, as "How to fill the starter" explains. They are the three blocks.
+3. Fill only the three texts at the top of `tree-data.ts` with my family, as "How to fill the starter" explains. They are the three blocks. When I send an export ZIP, its `family`, `tree` and `pictures` are these three texts, each picture that has `file` put back into `img` as a data: address.
 4. Open the Space once and see that names show. That is the only check. The files are tested: do not test saving, the storage, a slow connection or other screens, and add no cache, retry, reload or frame.
 
 If names do not show, or a file does not open, or the Space cannot be an app, stop trying: make a plain Space with the small page of Way 1 below, as it is. Then my changes stay in my browser, and Menu and Export keeps them. Tell me in one line which of the two I got.
