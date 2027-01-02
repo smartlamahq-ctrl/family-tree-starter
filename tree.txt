@@ -75,7 +75,7 @@ The three blocks are the same in both ways. In the whole file, change them with 
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-46",
+  "centre": "dana", "guide": "SL-FT-47",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -123,7 +123,7 @@ A headstone's key is `stones/` and the person's id. `says` is what a record says
 
 ### Changes in the page itself
 In the tree I can edit people, add relatives and add photos. **If possible, build the page from the start with an option to save data**, such as a private Space made as an app with its own storage, because a plain page often cannot get storage later. If that is not possible, or fails once, build the plain page, and do not keep me waiting for it. Make these changes last where you can:
-- **When my page lives in a place that can keep data**, such as a Space built as an app with storage, connect it. Before the Smart Lama script, define `window.TreeStore` with two functions: `load()` gives a promise of the last saved object, or of `null`, and `save(object)` stores the whole object, and with `null` deletes it. Store it as one JSON text, which can be several megabytes because of photos. It is for me alone. Put the tree straight into the page that I open, never into a frame inside it, and define `TreeStore` in that same page. The tree draws my family at once and fetches saved changes by itself afterwards, so add no waiting of your own. Then open the page fresh, once as it is and once with `load()` made 10 seconds slow: both times names must show, not the loading line. Change nothing else in the page.
+- **When my page lives in a place that can keep data**, such as a Space built as an app with storage, connect it. Before the Smart Lama script, define `window.TreeStore` with two functions: `load()` gives a promise of the last saved object, or of `null`, and `save(object)` stores the whole object, and with `null` deletes it. Store it as one JSON text, which can be several megabytes because of photos. It is for me alone. Define `TreeStore` in the page of the tree itself, not in a frame around it. The tree draws my family at once and fetches saved changes by itself afterwards, so add no waiting of your own. Change nothing else in the page.
 - **Otherwise** leave this out. Changes then stay in my browser, and Export saves them. Never say that they are saved for good when they are not.
 Keep the same id for every person, and never empty that storage: the page puts your update and my changes together by itself.
 
@@ -159,4 +159,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-46.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-47.
