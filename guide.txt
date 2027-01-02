@@ -28,6 +28,8 @@ Skip this part when my answers are already in the chat.
 > 2. Answer a few questions here
 > 3. Send something I already have: a family tree, a photo of one, or a guest list
 >
+> Write 1 or 2, or attach what you already have.
+>
 > Step 2. If I choose 1, do exactly this:
 >
 > Create an interactive in-chat family tree form. Top to bottom: me, my spouse(s), parents, grandparents and children, with editable name, surname, birth date, death date and residence fields. Prefill only information already in memory and include a Copy All button.
@@ -354,4 +356,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-39.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-40.
