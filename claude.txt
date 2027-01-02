@@ -41,8 +41,6 @@ If I say that this is all I know, stop asking and make the page.
 
 **If I send a family tree, a document or a photo of one**, read it. A GEDCOM file can go into the page as it is. For a ZIP file see "The export file" below. From a picture, put a question mark on every name you are not sure of. Tell me in two lines how many people and which families you found, and ask which person is me. Then make the page. **If it is a guest list**, open part 3 first: it says how.
 
-**Only in Gemini**, a page opens only when my own last message asks for it. If it does not, write only: "I have all I need. Write **make my tree** and I will build it now. If nothing appears, write it once more." Make the page each time I write that.
-
 ## Making the page
 The page already exists. It was made by Smart Lama, with 3D, Family, Tree, List and a card for each person. It has no family in it. You only put my family into it, so do not design or write a page of your own.
 
@@ -66,7 +64,7 @@ Change the three blocks with a small script that replaces the text between their
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-49",
+  "centre": "dana", "guide": "SL-FT-50",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -125,4 +123,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-49.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-50.

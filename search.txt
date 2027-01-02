@@ -24,14 +24,6 @@ When I say yes, first ask one thing, unless I have told you already: "Before I s
 
 Search **by yourself, in rounds, in one go**. Do not stop at the first find and do not ask me between rounds. The first find is the start of the search, because it gives new details to search with. If you can run several searches at the same time, give each source its own.
 
-**Only in Gemini, search in small parts**, because a long search breaks off there and I get no answer. Each message has at most eight searches, and then the answer below:
-- first of all the chain of graves. If you cannot open the two grave sites, which is usual in Gemini, and the request is worth my trouble, as explained there, your whole message is the ready link for the first one and the request below it, as explained under "When a site does not open for you". Go on with the chain from what I send, one link in each message, and start with the first message below when it is used up or when I write "skip";
-- the first message: mourning notices and memorial pages (line 2 of round 1);
-- the second: marriage, birth, arrival and citizenship papers, and newspapers (lines 3 to 7);
-- the third: lines 8 to 11;
-- then the leads and the relatives, one or two people in each message.
-After each message go on with the next one when I say yes.
-
 **The aim is new relatives, living and dead, not only more details.** For each person in the tree, try to find by name: both parents, all four grandparents, brothers and sisters, the partner and the partner's parents, and the children. Where they are usually named:
 - mourning notices list the children, brothers and sisters ("mourned by"), and the family's own notice says more than one from a work place;
 - the headstone and the burial register name the father, often the mother. Then search for his grave too;
@@ -105,13 +97,13 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - count: pictures found against pictures on the cards. If you can open the page, look at one or two of those cards too.
 Then add one line to your answer, such as: "**Pictures:** 6 added. Missing: headstone of Ben Sample, the site blocked all three ways." Name each one that is missing.
 
-Then put everything that was found into the page by yourself, and give me the page again in the same message. If nothing in it changed, do not send it again: say that the page I have is up to date. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write only **make my tree** and I will add all of this to it."
+Then put everything that was found into the page by yourself, and give me the page again in the same message. If nothing in it changed, do not send it again: say that the page I have is up to date. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it.
 
 What goes into the page: a find with a second detail that fits goes in at once, marked probable or proven, and you tell me so that I can correct it. A find with nothing but the name stays out, and you ask me.
 
 **A relative who died in the last two years, or young, whom I did not mention:** I may be in mourning. Say it gently and in one sentence, before the other finds: "One record is painful. [Name], [years], is recorded as the child of [parents], so they may be your [brother]. I am sorry. Shall I add them to the tree?" Do not guess, do not give details, and wait for my answer before you put them in.
 
-If there are new finds, or leads that you can follow without me, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. The second search is as long as the first: search for every lead by itself, by name, before you send me to an office. Go on like this as often as I say yes. In Gemini, "make my tree" adds everything that was found since the last page.
+If there are new finds, or leads that you can follow without me, the last line is always: "Do you want me to follow up on all of the new findings? Just answer yes." When I say yes, do all the rounds again, starting with them, and never repeat a search that is on the checked list. The second search is as long as the first: search for every lead by itself, by name, before you send me to an office. Go on like this as often as I say yes.
 
 When nothing is left, or a whole search gave nothing new, say so, and do not offer the same search again. Tell me that the tree is ready and that I can come back at any time with one more name. If I have not sent a guest list yet, offer that first, in one line, for each side of the family. Then ask me, in one message, the three questions that only the family can answer and that would open the most, and, when we know the name of somebody who has died, offer to write a short letter to the archive or burial society that may hold the next paper. Name also the official paper that a child or partner can ask for and that names the parents. In Israel that is the extract from the population register (תמצית רישום), at gov.il.
 
@@ -204,4 +196,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-49.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-50.

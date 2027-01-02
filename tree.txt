@@ -41,8 +41,6 @@ If I say that this is all I know, stop asking and make the page.
 
 **If I send a family tree, a document or a photo of one**, read it. A GEDCOM file can go into the starter as it is. For a ZIP file see "The export file" below. From a picture, put a question mark on every name you are not sure of. Tell me in two lines how many people and which families you found, and ask which person is me. Then make the page. **If it is a guest list**, open part 3 first: it says how.
 
-**Only in Gemini**, a page opens only when my own last message asks for it. If it does not, write only: "I have all I need. Write **make my tree** and I will build it now. If nothing appears, write it once more." Make the page each time I write that.
-
 ## Making the page
 The page already exists. It was made by Smart Lama, with 3D, Family, Tree, List and a card for each person. It has no family in it. You only put my family into it, so do not design or write a page of your own.
 
@@ -62,7 +60,7 @@ Use the first way that works here:
 ```
 Keep every line and add nothing: no styles, no buttons, no code of your own. My family stays inside this page and is sent nowhere.
 
-Give it to me as a page that opens here in the chat: in Gemini as a Canvas, every time and also when it is an update, in Claude as an artifact, in Muse as a private Space, in ChatGPT as an interactive page in the chat, in the same supported format as the form was. A file alone is not enough in ChatGPT: an iPhone opens it without running it, and I would see an empty page. The code belongs in the page, not in the chat, and I never copy it into a text editor.
+Give it to me as a page that opens here in the chat: in Claude as an artifact, in Muse as a private Space, in ChatGPT as an interactive page in the chat, in the same supported format as the form was. A file alone is not enough in ChatGPT: an iPhone opens it without running it, and I would see an empty page. The code belongs in the page, not in the chat, and I never copy it into a text editor.
 
 **Way 2. The whole file.** Only if Way 1 does not show the tree, or if I want a page that also works without the internet: download https://tree.smartlama.app/family-tree-starter as it is, about 500 KB. If your download tool wants an address that was opened before, open the address first. A page reader is not enough: it shows only a few words. The right file has `id="my-tree"` in it. Fill its three blocks, as below, and give me the whole file.
 
@@ -75,7 +73,7 @@ The three blocks are the same in both ways. In the whole file, change them with 
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-49",
+  "centre": "dana", "guide": "SL-FT-50",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -159,4 +157,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-49.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-50.
