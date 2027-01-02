@@ -7,14 +7,13 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint a1cbadf2195c
+Fingerprint b68c082e7087
 You may also put unchanged copies of these files beside the page of your own family, in your own private space at your AI assistant.
 */
 const Look=(()=>{const ALL=["green","album","evening","daylight"],NAMES={green:"Green",album:"Album",evening:"Evening",daylight:"Daylight"},root=document.documentElement;let now=ALL[0],fn=null;const keep_get=()=>localStorage.getItem("my-tree-look"),keep_set=v=>localStorage.setItem("my-tree-look",v),put=n=>{now=ALL.includes(n)?n:ALL[0],now===ALL[0]?root.removeAttribute("data-look"):root.setAttribute("data-look",now)};try{put(keep_get())}catch(e){}return{next:()=>{put(ALL[(ALL.indexOf(now)+1)%ALL.length]);try{keep_set(now)}catch(e){}fn&&fn()},name:()=>NAMES[now],onchange:f=>{fn=f},colour:k=>getComputedStyle(root).getPropertyValue("--"+k).trim()}})();
 const PAGE = "<!DOCTYPE html>\n" +
 "<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Family tree</title>\n" +
 "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,maximum-scale=1\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"referrer\" content=\"no-referrer\">\n" +
-"<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@700&display=swap\">\n" +
 "<link rel=\"stylesheet\" href=\"tree.css\">\n" +
 "<scr" + "ipt defer src=\"https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js\"></scr" + "ipt>\n" +
 "<scr" + "ipt defer src=\"tree-1.js\"></scr" + "ipt>\n" +
@@ -37,6 +36,7 @@ if (window.claude && claude.use) { claude.use('artifact').then(a => { if (a) { K
 // The family is in three blocks of the page. This puts the finished tree around them.
 { const mine = ['my-family', 'my-tree', 'my-pictures'].map(id => document.getElementById(id)), add = (tag, o) => document.head.append(Object.assign(document.createElement(tag), o));
 add('link', { rel: 'icon', href: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzBmMzUyOCIvPjxwYXRoIGQ9Ik0xNiAyNlYxM00xNiAxOWwtNy01TTE2IDE3bDctNSIgc3Ryb2tlPSIjOGZkY2FlIiBzdHJva2Utd2lkdGg9IjIuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTYiIGN5PSI5IiByPSI0IiBmaWxsPSIjZmZkMjdhIi8+PGNpcmNsZSBjeD0iOCIgY3k9IjEyIiByPSIzLjMiIGZpbGw9IiNmZjhmN2EiLz48Y2lyY2xlIGN4PSIyNCIgY3k9IjEwLjUwMCIgcj0iMy4zMDAiIGZpbGw9IiM4ZmM0ZWUiLz48L3N2Zz4K" });
+add('link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@700&display=swap' }); // from here, and not as a line of the page: there the tree would wait for as long as the address of the fonts does not answer
 document.body.replaceChildren(...mine); document.body.insertAdjacentHTML('beforeend', "<header><h1 id=\"title\"></h1><span id=\"count\"></span><button id=\"lookb\" class=\"icon look\" aria-label=\"Colours\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\"><path fill=\"#1d6b4c\" d=\"M12 12V2a10 10 0 0 0-10 10z\"/><path fill=\"#f0dcae\" d=\"M12 12h10a10 10 0 0 0-10-10z\"/><path fill=\"#3a4386\" d=\"M12 12v10a10 10 0 0 0 10-10z\"/><path fill=\"#c9dcf5\" d=\"M12 12H2a10 10 0 0 0 10 10z\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/></svg></button><span class=\"icon globe\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\"><path d=\"M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c3 2.500 4 5.500 4 9s-1 6.500-4 9c-3-2.500-4-5.500-4-9s1-6.500 4-9ZM3.500 9h17M3.500 15h17\"/></svg><span id=\"tongue\"></span><select id=\"lang\" aria-label=\"Language\"></select></span></header>\n" +
 "<div id=\"bar\" inert><div id=\"find\"><input id=\"q\" type=\"search\" placeholder=\"Find a person\" aria-label=\"Find a person or birthplace\" autocomplete=\"off\"><div id=\"hits\" hidden></div></div>\n" +
 "<div id=\"tabs\" role=\"group\" aria-label=\"Choose a view\"><button data-m=\"fam\" aria-pressed=\"true\">Family</button><button data-m=\"anc\" aria-pressed=\"false\">Tree</button><button data-m=\"fan\" aria-pressed=\"false\">Fan</button><button data-m=\"list\" aria-pressed=\"false\">List</button><button data-m=\"3d\" aria-pressed=\"false\">3D</button></div>\n" +

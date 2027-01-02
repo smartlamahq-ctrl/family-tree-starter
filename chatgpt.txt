@@ -101,7 +101,7 @@ Each block is one of the three JSON files. When I send you a page that is alread
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-47",
+  "centre": "dana", "guide": "SL-FT-48",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -160,4 +160,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-47.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-48.

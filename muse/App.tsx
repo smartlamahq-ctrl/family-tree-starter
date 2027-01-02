@@ -26,8 +26,9 @@ function startTree(): void {
 
   // The app keeps room for its bar at the bottom of a phone. The tree replaces the page, so it takes that room along.
   const shell = document.querySelector<HTMLElement>("[data-hatch-space-root]");
-  const room = shell ? getComputedStyle(shell).getPropertyValue("--bottom-padding").trim() : "";
-  if (room) document.documentElement.style.setProperty("--bottom-padding", room);
+  const style = shell ? getComputedStyle(shell) : null;
+  const room = style ? style.getPropertyValue("--bottom-padding").trim() || style.paddingBottom : "";
+  if (room && room !== "0px") document.documentElement.style.setProperty("--bottom-padding", room);
 
   window.TreeStore = {
     async load() {

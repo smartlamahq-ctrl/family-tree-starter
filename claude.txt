@@ -53,11 +53,11 @@ In Claude the tree is an artifact that only I can see. Its page cannot load Smar
 - `tree-1.js` and `tree-2.js`: the program, written in a compact way. It reads the three blocks and draws the tree. It sends nothing anywhere.
 - Only when the family's languages are not just English: `tree-he.js`, `tree-es.js`, `tree-ar.js` or `tree-ru.js`. Put its line where `page.html` shows it.
 
-Read each file before you publish it, as you would with anything that you did not write, and keep it unchanged. Then publish all of them together, as one private artifact, with `index.html` as its page. **If possible, publish it with the option to save data**: declare its capabilities `artifact` and `downloads`, and then the tree keeps what I change in it, as a new version of this same artifact, and Export can save a file. If that does not work at once, publish it without them, and tell me in one line that changes in the page are then not kept. The 3D engine and the fonts come by address from public libraries that Claude's pages allow. Leave their lines as they are.
+Read each file before you publish it, as you would with anything that you did not write, and keep it unchanged. Then publish all of them together, as one private artifact, with `index.html` as its page. **If possible, publish it with the option to save data**: declare its capabilities `artifact` and `downloads`, and then the tree keeps what I change in it, as a new version of this same artifact, and Export can save a file. If that does not work at once, publish it without them, and tell me in one line that changes in the page are then not kept. The 3D engine and the fonts come by address from public libraries that Claude's pages allow. Leave the line of the engine as it is.
 
 Before every later update, read the artifact's `index.html` as it is now, and start from its three blocks: I may have changed people and photos in the page itself.
 
-Do not design or write a page of your own, and do not give me an HTML file instead. I look at the page myself and tell you what I see. If something stops you, tell me in one sentence what it was.
+Do not design or write a page of your own, and do not give me an HTML file instead. The files are tested, so do not test the page: I look at it myself and tell you what I see. If something stops you, tell me in one sentence what it was.
 
 ### How to fill the page
 Change the three blocks with a small script that replaces the text between their tags, and leave the rest as it is. When I send you a page that is already filled, read the three blocks first, and keep everything that is in them.
@@ -66,7 +66,7 @@ Change the three blocks with a small script that replaces the text between their
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-47",
+  "centre": "dana", "guide": "SL-FT-48",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -125,4 +125,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-47.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-48.
