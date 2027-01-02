@@ -45,7 +45,7 @@ If I say that this is all I know, stop asking and make the page.
 The page already exists. It was made by Smart Lama, with 3D, Family, Tree, List and a card for each person. It has no family in it. You only put my family into it, so do not design or write a page of your own.
 
 ### Get the page
-In ChatGPT the tree is a private website, a ChatGPT Site, that only I can open. The page is finished and tested, so there is nothing to develop. **If possible, build it with the option to save data**: the site's own storage then keeps what I change, such as a photo. What takes time is the way to the site, so do steps 1, 2 and 3 at the same time where your tools allow it, and when something fails, repeat only that one step:
+In ChatGPT the tree is a private website, a ChatGPT Site, that only I can open. The page is finished, so there is nothing to develop. **If possible, build it with the option to save data**: the site's own storage then keeps what I change. What takes time is the way to the site, so do steps 1, 2 and 3 at the same time where your tools allow it, and when something fails, repeat only that one step:
 
 1. Download the finished page as it is, about 600 KB: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/family-tree-starter.html. Get also the small server file beside it, which is finished too: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/site-worker.js. They need no other file, package or address. Load both straight into your workspace, such as with `curl -fsSLO`. Do not read them into the chat and do not change their code. For this and for everything you send with Git, use the certificates that your workspace already trusts from the start, and never switch the check off.
 2. Write my family straight into three JSON files, `my-family.json`, `my-tree.json` and `my-pictures.json`, as described below. No GEDCOM file, unless I gave you one: then save that one as `my-tree.json`, unchanged.
@@ -101,7 +101,7 @@ Each block is one of the three JSON files. When I send you a page that is alread
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana",
+  "centre": "dana", "guide": "SL-FT-46",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -160,4 +160,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-45.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-46.
