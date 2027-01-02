@@ -7,7 +7,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint 744c548ec1d9
+Fingerprint 15c808022333
 You may also put unchanged copies of these files beside the page of your own family, in your own private space at your AI assistant.
 */
 MORE.ru=(()=>{const MONTH={Jan:["январь","января"],Feb:["февраль","февраля"],Mar:["март","марта"],
