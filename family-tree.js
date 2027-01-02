@@ -7,7 +7,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint 529040851d0f
+Fingerprint 744c548ec1d9
 The open-source parts inside, three.js and two fonts, keep their own licences: they are at the end of this file.
 */
 (async () => {
