@@ -53,7 +53,7 @@ In Claude the tree is an artifact that only I can see. Its page cannot load Smar
 - `tree-1.js` and `tree-2.js`: the program, written in a compact way. It reads the three blocks and draws the tree. It sends nothing anywhere.
 - Only when the family's languages are not just English: `tree-he.js`, `tree-es.js`, `tree-ar.js` or `tree-ru.js`. Put its line where `page.html` shows it.
 
-Read each file before you publish it, as you would with anything that you did not write, and keep it unchanged. Then publish all of them together, as one private artifact, with `index.html` as its page, and declare its capabilities `artifact` and `downloads` if you can: then the tree keeps what I change in it, as a new version of this same artifact, and Export can save a file. If that does not work at once, publish it without them. The 3D engine and the fonts come by address from public libraries that Claude's pages allow. Leave their lines as they are.
+Read each file before you publish it, as you would with anything that you did not write, and keep it unchanged. Then publish all of them together, as one private artifact, with `index.html` as its page. **If possible, publish it with the option to save data**: declare its capabilities `artifact` and `downloads`, and then the tree keeps what I change in it, as a new version of this same artifact, and Export can save a file. If that does not work at once, publish it without them. The 3D engine and the fonts come by address from public libraries that Claude's pages allow. Leave their lines as they are.
 
 Before every later update, read the artifact's `index.html` as it is now, and start from its three blocks: I may have changed people and photos in the page itself.
 
@@ -125,4 +125,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-43.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-44.

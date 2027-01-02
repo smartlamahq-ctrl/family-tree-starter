@@ -152,7 +152,7 @@ A headstone's key is `stones/` and the person's id. `says` is what a record says
 **Before you give me the page, check it:** the three blocks are valid, every id that is used exists, the number of people is right, everything below `END OF THE BLOCKS` is unchanged, and the text `</script` is in none of the blocks. If you can open the page in a browser, look at it. Do not worry me with checks that you could not do. If the page says that the family could not be read, it also says why: correct that.
 
 ### Changes in the page itself
-In the tree I can edit people, add relatives and add photos. Where you can, make these changes last:
+In the tree I can edit people, add relatives and add photos. **If possible, build the page from the start with an option to save data**, such as a private Space made as an app with its own storage, because a plain page often cannot get storage later. If that is not possible, or fails once, build the plain page, and do not keep me waiting for it. Make these changes last where you can:
 - **When my page lives in a place that can keep data**, such as a Space built as an app with storage, connect it. Before the Smart Lama script, define `window.TreeStore` with two functions: `load()` gives a promise of the last saved object, or of `null`, and `save(object)` stores the whole object, and with `null` deletes it. Store it as one JSON text, which can be several megabytes because of photos. It is for me alone. Change nothing else in the page.
 - **Otherwise** leave this out. Changes then stay in my browser, and Export saves them. Never say that they are saved for good when they are not.
 Keep the same id for every person, and never empty that storage: the page puts your update and my changes together by itself.
@@ -374,4 +374,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-43.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-44.
