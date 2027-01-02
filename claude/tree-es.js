@@ -7,7 +7,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint 4ee96166bfa5
+Fingerprint b971cabaea0f
 You may also put unchanged copies of these files beside the page of your own family, in your own private space at your AI assistant.
 */
 WORDS.es={" to {0}":" con {0}","1 month":"1 mes","1, parents":"1, padres","12 Feb 1950, or just 1950":"12 feb 1950, o solo 1950","2, grandparents":"2, abuelos","3, great-grandparents":"3, bisabuelos",
