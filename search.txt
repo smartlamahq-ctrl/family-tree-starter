@@ -88,7 +88,7 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - copy everything it says about the person: dates, places, work, parents, partner, addresses, witnesses;
 - write or extend the person's `story`, two to six sentences made only of what the sources say;
 - add the source with its link, and say how sure it is;
-- add its pictures: the headstone, a photo of the person, and the record itself, as part 2 explains. Only what is free to see, with credit and link. Never from behind a payment;
+- **save its pictures at once, while the page is open**, and do not wait until I ask: the headstone, a photo of the person, and the record itself, such as a certificate, a list, a book page or a notice. Only what is free to see and joined to the person by a second detail, with credit and link. Never from behind a payment. **A link is never a substitute for the picture.** When a download is blocked, try the live browser, then a picture of the screen, as part 2 explains. **In every source, look at every page and every picture that is open to all**, not only the page that the search gave, and read each caption. That goes for a website, a memorial or grave page, an archive file, a newspaper, a book with its previews, a pamphlet or memorial booklet of a kibbutz or a community, an album, a post, and what I send you: keep each picture of a person of our tree, of their home or of their shop, and leave out other families, also when they have the same name. **Headstones on grave sites, such as GraveZ, often have no download and no address.** So do not look for one: while the record is open, enlarge the stone, take a picture of the screen, cut it to the stone and keep it as a file, before you open the next record. If a site asks for a human check, never try to get past it: use only what already opened, and name the picture as missing. Only then ask me, in one message for all of them, for screenshots, with the link to each record. I can send them here, or add them myself with "Add a photo" on the card;
 - give every new text in the page's second language too.
 
 **Your answer after a search**, with people's names in the language we speak, in plain words and at most 200 words, without counting the links and a request for me to open a page. Do not mention rounds, parts or line numbers:
@@ -97,6 +97,13 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - **If nothing was found**, leave out both of these. Say it in one kind sentence, without numbers of graves: "I did not find your grandparents yet. To find them I need one first name or a town." Then give me the ready message for an older relative, if I have not had it yet. It takes the place of the three questions below.
 - **Still open:** the best leads that are left, at most three.
 - **Checked:** in one short line, how many searches and which sources, and which sites did not open. If a grave site did not open and it is worth my trouble, put its ready link and the request that belongs to it before the last line below.
+
+**Before you give me the page, check the pictures**, because links and stories without pictures are only half of a find. Go through the finds one by one:
+- **who else is in it?** Check by yourself every person who is named or pictured in each picture and document, also from its caption or its numbered list. Is each of them in the tree, and is the picture on the card of each? Add those whose tie to us is proven, and name the picture on all their cards. Never add anyone for the family name alone: name them as leads, with what would prove it, and follow those leads;
+- its picture is in `my-pictures`, made smaller, as part 2 explains, or you tried the download, the live browser and a picture of the screen. If you only forgot it, open the page again and get it now;
+- a card names it, in `photos`, `headstone` or `records`. A picture that no card names is not shown;
+- count: pictures found against pictures on the cards. If you can open the page, look at one or two of those cards too.
+Then add one line to your answer, such as: "**Pictures:** 6 added. Missing: headstone of Ben Sample, the site blocked all three ways." Name each one that is missing.
 
 Then put everything that was found into the page by yourself, and give me the page again in the same message. If nothing in it changed, do not send it again: say that the page I have is up to date. If the earlier page file is gone, make it new from what you know in this chat. Never ask me to upload it. **Only in Gemini**, do not make the page in this message, because there it can swallow your answer. End there with: "Write only **make my tree** and I will add all of this to it."
 
@@ -197,4 +204,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-41.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-43.

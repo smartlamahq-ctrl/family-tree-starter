@@ -39,18 +39,18 @@ Work out for yourself what you can. Ask whether somebody is living only when it 
 
 If I say that this is all I know, stop asking and make the page.
 
-**If I send a family tree, a document or a photo of one**, read it. A GEDCOM file can go into the starter as it is. From a picture, put a question mark on every name you are not sure of. Tell me in two lines how many people and which families you found, and ask which person is me. Then make the page. **If it is a guest list**, open part 3 first: it says how.
+**If I send a family tree, a document or a photo of one**, read it. A GEDCOM file can go into the starter as it is. For a ZIP file see "The export file" below. From a picture, put a question mark on every name you are not sure of. Tell me in two lines how many people and which families you found, and ask which person is me. Then make the page. **If it is a guest list**, open part 3 first: it says how.
 
 ## Making the page
 The page already exists. It was made by Smart Lama, with 3D, Family, Tree, List and a card for each person. It has no family in it. You only put my family into it, so do not design or write a page of your own.
 
 ### Get the page
-In ChatGPT the tree is a private website, a ChatGPT Site, that only I can open. The page is finished and tested, so there is nothing to develop. What takes time is the way to the site, so do steps 1, 2 and 3 at the same time where your tools allow it, and when something fails, repeat only that one step:
+In ChatGPT the tree is a private website, a ChatGPT Site, that only I can open. The page is finished and tested, so there is nothing to develop. It keeps what I change in it, such as a name or a photo, in the site's own storage. What takes time is the way to the site, so do steps 1, 2 and 3 at the same time where your tools allow it, and when something fails, repeat only that one step:
 
-1. Download the finished page as it is, about 600 KB: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/family-tree-starter.html. It is one file that holds everything, and it needs no other file, package or address. Load it straight into your workspace, such as with `curl -fsSLO`. Do not read it into the chat and do not change its code. For this and for everything you send with Git, use the certificates that your workspace already trusts from the start, and never switch the check off.
+1. Download the finished page as it is, about 600 KB: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/family-tree-starter.html. Get also the small server file beside it, which is finished too: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/site-worker.js. They need no other file, package or address. Load both straight into your workspace, such as with `curl -fsSLO`. Do not read them into the chat and do not change their code. For this and for everything you send with Git, use the certificates that your workspace already trusts from the start, and never switch the check off.
 2. Write my family straight into three JSON files, `my-family.json`, `my-tree.json` and `my-pictures.json`, as described below. No GEDCOM file, unless I gave you one: then save that one as `my-tree.json`, unchanged.
-3. Register a new private ChatGPT Site with access for me alone. Give it a name in its address that nobody else can have, `family-tree-` and eight random letters and digits, and not my family name.
-4. Run this script in the same folder. It fills the page and checks the links between the people:
+3. Register a new private ChatGPT Site with access for me alone. Give it a name in its address that nobody else can have, `family-tree-` and eight random letters and digits, and not my family name. Turn on its file storage (R2) with the binding `BUCKET`. It needs no database.
+4. Run this script in the same folder. It fills the page, checks the links between the people and writes the finished site into `dist`:
 ```
 import json, pathlib, re
 page = pathlib.Path("family-tree-starter.html").read_text(encoding="utf-8")
@@ -66,10 +66,19 @@ for name in ("my-family", "my-tree", "my-pictures"):
     text = text.replace("</", "<\\/")
     page, n = re.subn(r'(<script type="[^"]+" id="' + name + r'">).*?(?=</script>)', lambda m: m.group(1) + text, page, count=1, flags=re.S)
     assert n == 1, name
-pathlib.Path("index.html").write_text(page, encoding="utf-8")
+worker = pathlib.Path("site-worker.js").read_text(encoding="utf-8")
+settings = pathlib.Path(".openai/hosting.json")
+site = json.loads(settings.read_text()) if settings.exists() else {}
+site.update({"d1": None, "r2": "BUCKET"})
+site.pop("static", None)
+for path, text in (("index.html", page), ("dist/server/index.js", "const PAGE = " + json.dumps(page) + ";\n" + worker), (".openai/hosting.json", json.dumps(site)), ("dist/.openai/hosting.json", json.dumps(site))):
+    pathlib.Path(path).parent.mkdir(parents=True, exist_ok=True)
+    pathlib.Path(path).write_text(text, encoding="utf-8")
 print(len(page))
 ```
-5. Publish `index.html`, unchanged, as the only page of that site, in the shortest way that Sites supports. Serve it as a ready file at the site's first address. No other pages, no framework components, no database, no sign-in of its own, no packages to install and no new design. A later change or find goes into the same site.
+5. Publish `dist` as that site, a plain Worker in one file, in the shortest way that Sites supports. There is nothing to build. No other pages, no framework components, no database, no sign-in of its own, no packages to install and no new design. If the storage or the Worker cannot be set up in one try, publish `index.html` alone as a static site, and tell me in one line that changes I make in the page stay in my browser.
+
+A later change or find goes into the same site, with the same three files and steps 4 and 5. Never empty its storage: it holds what I changed in the page, and the page puts both together by itself.
 
 Do not test the page in a browser and do not wait for its 3D view: your workspace may not be able to show 3D. I open the site myself and tell you what I see.
 
@@ -111,7 +120,7 @@ Each block is one of the three JSON files. When I send you a page that is alread
   { "id": "ruth", "name": "Ruth", "family": "Sample", "birthFamily": "Model", "sex": "F", "born": "1953" } ]
 ```
 - `id`: short, in English letters, without spaces, different for everybody. Never change it later.
-- `father`, `mother`, `partners`: ids from this list. A child names its parents. Brothers and sisters need nothing more: they have the same parents. Write a couple once, on either of the two.
+- `father`, `mother`, `partners`: ids from this list. A child names its parents. Brothers and sisters need nothing more: they have the same parents. When neither parent is known, write `"siblingOf"` with the id of the other one. Write a couple once, on either of the two.
 - `family` is the family name today, `birthFamily` the one at birth when it is different.
 - `born`, `died`: "15 MAR 1916", "MAR 1916", "1916", "about 1916", "before 1916", "after 1916" or "between 1910 and 1914". `died` is `true` when the person has died and nobody knows when. Leave it out for the living. When you know only the day of a mourning notice, write the month, "about FEB 2015", and say why in `notes`.
 - `married`: a date, or `true` when they are married and the date is not known. Without it the page says "partner". `divorced` works the same way.
@@ -122,8 +131,10 @@ Each block is one of the three JSON files. When I send you a page that is alread
 - Leave out what is not known. Never write "unknown" or "?" as a name: a parent who is not known is simply not in the list, and the page draws a dashed box for them. The one exception is a grandparent who joins an uncle, an aunt or a cousin to us: "Father of Ben", as the part on guest lists says.
 
 **3. `my-pictures`**, JSON. Add pictures by yourself, also those that the search finds. `img` is one of two things:
-- **the picture itself**, as in the examples. Use this for pictures that I send you, and whenever you can download the picture;
-- **its web address**, `"img": "https://…"`, when you cannot download it. It must be the direct address of the picture file, which you really saw on the page. Never guess one. If it cannot be shown, the page leaves it out and the link stays.
+- **the picture itself**, as in the examples. Use this for pictures that I send you, and for every picture you find. When a download is blocked, open the page in your live browser, enlarge the picture and save it there, or take a picture of the screen and cut it to the picture;
+- **its web address**, `"img": "https://…"`, only when nothing else works, because many private pages leave it empty. It must be the direct address of the picture file, which you really saw on the page. Never guess one. Many sites block this, and then the card says that a picture is missing.
+
+Never write a file name or a path, such as `images/ben.jpg`: the page is one file, and the card would stay empty. Put each picture in only once, and name it on the card of everyone in it, as a photo or as a record.
 
 Always write `credit`, and put the link to the page into the person's `sources` or `records`. Make a picture that you put in smaller first: at most 1000 pixels on its longer side for a photo and 1600 for a record, as JPEG or WebP.
 ```
@@ -136,6 +147,9 @@ A headstone's key is `stones/` and the person's id. `says` is what a record says
 
 **Before you give me the page, check it:** the script ran without an error and the number of people is right. That is enough. Do not worry me with checks that you could not do. If the page says that the family could not be read, it also says why: correct that.
 
+### The export file
+Menu and Export save a finished tree as one ZIP. When I send you one, its `family-tree.json` holds the three blocks as `family`, `tree` and `pictures`. Put them into the page with a small script, and put each picture that has `file` back into `img` from the ZIP, as a data: address. Ask nothing that it already answers. If my page has no Export and I ask for one, give me the same ZIP, with `"version": 1`.
+
 ### Give me the page
 Before you start, write one line: "I am building your tree. It takes a few minutes." Then write nothing until the site is ready. When it is ready, send one message of at most 30 words: the link of the site, one line for a guess that I must check, only if there is one, and as the last line one short question in my language: "Start searching now?" Write no instructions and no summary. When I say yes, open part 3 and follow it. If the site could not be made, say so, and tell me which part is ready. Do not pretend.
 
@@ -146,4 +160,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-41.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-43.
