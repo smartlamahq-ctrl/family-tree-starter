@@ -45,9 +45,9 @@ If I say that this is all I know, stop asking and make the page.
 The page already exists. It was made by Smart Lama, with 3D, Family, Tree, List and a card for each person. It has no family in it. You only put my family into it, so do not design or write a page of your own.
 
 ### Get the page
-In ChatGPT the tree is a private website, a ChatGPT Site, that only I can open. The page is finished and tested, so there is nothing to develop. What takes time is the way to the site, so do steps 1, 2 and 3 at the same time where your tools allow it, join what you can into one tool call, and when something fails, repeat only that one step in the simplest other way and keep what already worked. Work in a new, empty folder, never in an older copy. Ask me for no further connections or permissions: I have agreed to this private site, so take another way instead. Aim to be done within a minute:
+In ChatGPT the tree is a private website, a ChatGPT Site, that only I can open. The page is finished and tested, so there is nothing to develop. What takes time is the way to the site, so do steps 1, 2 and 3 at the same time where your tools allow it, and when something fails, repeat only that one step:
 
-1. Download the finished page as it is, about 600 KB: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/family-tree-starter.html. It is one file that holds everything, and it needs no other file, package or address. Load it straight into your workspace, such as with `curl -fsSLO`. Do not read it into the chat and do not change its code. For this and for everything you send with Git, use the certificates that your workspace already trusts from the start (`GIT_SSL_CAINFO="$SSL_CERT_FILE"`), and never switch the check off.
+1. Download the finished page as it is, about 600 KB: https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/family-tree-starter.html. It is one file that holds everything, and it needs no other file, package or address. Load it straight into your workspace, such as with `curl -fsSLO`. Do not read it into the chat and do not change its code. For this and for everything you send with Git, use the certificates that your workspace already trusts from the start, and never switch the check off.
 2. Write my family straight into three JSON files, `my-family.json`, `my-tree.json` and `my-pictures.json`, as described below. No GEDCOM file, unless I gave you one: then save that one as `my-tree.json`, unchanged.
 3. Register a new private ChatGPT Site with access for me alone. Give it a name in its address that nobody else can have, `family-tree-` and eight random letters and digits, and not my family name.
 4. Run this script in the same folder. It fills the page and checks the links between the people:
@@ -69,9 +69,9 @@ for name in ("my-family", "my-tree", "my-pictures"):
 pathlib.Path("index.html").write_text(page, encoding="utf-8")
 print(len(page))
 ```
-5. Publish `index.html`, unchanged, as the only page of that site, in the shortest way that Sites supports: ask for automatic publication for me alone when you push with Git, and if that is not accepted, save and deploy in one step. Serve it as a ready file at the site's first address. No other pages, no framework components, no database, no sign-in of its own, no packages to install and no new design. A later change or find goes into the same site.
+5. Publish `index.html`, unchanged, as the only page of that site, in the shortest way that Sites supports. Serve it as a ready file at the site's first address. No other pages, no framework components, no database, no sign-in of its own, no packages to install and no new design. A later change or find goes into the same site.
 
-Check only four things: the number of people, the links between them, that I alone can open the site, and that it is online. Do not test the page in a browser and do not wait for its 3D view: your workspace may not be able to show 3D. I open the site myself and tell you what I see.
+Do not test the page in a browser and do not wait for its 3D view: your workspace may not be able to show 3D. I open the site myself and tell you what I see.
 
 **Only if this chat cannot make a ChatGPT Site**, such as on a plan without Sites: say so in one line, and show this small page here in the chat instead, as an interactive page, with the three blocks filled in. Its last script line brings in the same finished program:
 ```
