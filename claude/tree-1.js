@@ -7,7 +7,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint 24aa6fb1edb0
+Fingerprint cf5d9b88a401
 You may also put unchanged copies of these files beside the page of your own family, in your own private space at your AI assistant.
 */
 const Look=(()=>{const ALL=["green","album","evening","daylight"],NAMES={green:"Green",album:"Album",evening:"Evening",daylight:"Daylight"},root=document.documentElement;let now=ALL[0],fn=null;const keep_get=()=>localStorage.getItem("my-tree-look"),keep_set=v=>localStorage.setItem("my-tree-look",v),put=n=>{now=ALL.includes(n)?n:ALL[0],now===ALL[0]?root.removeAttribute("data-look"):root.setAttribute("data-look",now)};try{put(keep_get())}catch(e){}return{next:()=>{put(ALL[(ALL.indexOf(now)+1)%ALL.length]);try{keep_set(now)}catch(e){}fn&&fn()},name:()=>NAMES[now],onchange:f=>{fn=f},colour:k=>getComputedStyle(root).getPropertyValue("--"+k).trim()}})();
@@ -57,7 +57,7 @@ document.body.replaceChildren(...mine); document.body.insertAdjacentHTML('before
 "<section id=\"sheet\" class=\"sheet\" hidden aria-live=\"polite\"></section>\n" +
 "<div id=\"opening\"><div class=\"kin\" aria-hidden=\"true\"><i>Grandfather</i><i>Grandmother</i><i>Grandfather</i><i>Grandmother</i><i class=\"w\">Father</i><i class=\"w\">Mother</i><i class=\"me_\">You</i></div><h2 id=\"emptyh\"></h2><p id=\"emptyp\"></p><pre id=\"emptyd\" dir=\"ltr\"></pre><a class=\"btn\" href=\"https://tree.smartlama.app/build-your-own-tree\" target=\"_blank\" rel=\"noopener\">Get the instructions</a></div>\n" +
 "<div id=\"msg\" hidden role=\"status\"><span></span><button hidden></button></div></div>\n" +
-"<a id=\"made\" href=\"https://tree.smartlama.app/build-your-own-tree\" target=\"_blank\" rel=\"noopener\">Made with the free family tree by Smart Lama</a>"); }
+"<a id=\"made\" href=\"https://smartlama.app/\" target=\"_blank\" rel=\"noopener\">Made with the free family tree by Smart Lama</a>"); }
 const read_=id=>{try{return JSON.parse(document.getElementById(id).textContent)}catch(e){console.error("The block "+id+" is not valid JSON: "+e.message);return{}}};
 const MY=read_("my-family"),PICTURES=read_("my-pictures");
 MY.texts||={};

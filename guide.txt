@@ -103,7 +103,7 @@ The three blocks are the same in both ways. In the whole file, change them with 
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-50",
+  "centre": "dana", "guide": "SL-FT-51",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -180,7 +180,7 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 - Tapping the person in the middle opens a card: names, dates and places, work, story, parents, partner, children, sources, photos.
 - A dashed box where a parent is not known.
 - Dark green ground (#0f3528), light letters (#eff6ea), large text, buttons at least 44 pixels high, and it must fit a phone 360 pixels wide. For Hebrew and Arabic the whole page runs from right to left.
-- A menu with one button that saves the family as a file, and at the bottom the line "Made with the free family tree by Smart Lama", linked to https://tree.smartlama.app/build-your-own-tree.
+- A menu with one button that saves the family as a file, and at the bottom the line "Made with the free family tree by Smart Lama", linked to https://smartlama.app/.
 
 # Part 3. The online search
 
@@ -364,4 +364,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-50.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-51.
