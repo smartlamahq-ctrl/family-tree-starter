@@ -7,7 +7,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint f9383742961d
+Fingerprint 529040851d0f
 You may also put unchanged copies of these files beside the page of your own family, in your own private space at your AI assistant.
 */
 const Look=(()=>{const ALL=["green","album","evening","daylight"],NAMES={green:"Green",album:"Album",evening:"Evening",daylight:"Daylight"},root=document.documentElement;let now=ALL[0],fn=null;const keep_get=()=>localStorage.getItem("my-tree-look"),keep_set=v=>localStorage.setItem("my-tree-look",v),put=n=>{now=ALL.includes(n)?n:ALL[0],now===ALL[0]?root.removeAttribute("data-look"):root.setAttribute("data-look",now)};try{put(keep_get())}catch(e){}return{next:()=>{put(ALL[(ALL.indexOf(now)+1)%ALL.length]);try{keep_set(now)}catch(e){}fn&&fn()},name:()=>NAMES[now],onchange:f=>{fn=f},colour:k=>getComputedStyle(root).getPropertyValue("--"+k).trim()}})();
