@@ -1,0 +1,11 @@
+/* The Smart Lama script brings its own styles for the whole page. This only keeps the document neutral underneath it. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* The credit line stays clear of the bar at the bottom of the phone app. */
+body > a#made {
+  padding-bottom: calc(8px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+}
