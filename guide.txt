@@ -50,7 +50,7 @@ Never ask for identity numbers, addresses or phone numbers.
 - family names that were not written: my father's parents have his family name at birth, my children and my brothers and sisters the family's own. A mother's mother stays without one;
 - my parents, and each pair of grandparents, were married, unless I say otherwise;
 - whether a grandparent is living: if nothing says it, leave it open.
-- the residence: where a living person lives, or where somebody who has died last lived. It is not a place of birth. Write only the town, in `notes`, such as "Lived in Haifa", and never a street or a number, also when it is in my answers.
+- the residence: where a living person lives, or where somebody who has died last lived. It is not a place of birth. Write only the town, in `residence`, such as "Haifa", and never a street or a number, also when it is in my answers.
 
 What cannot be right, such as a mother younger than her child, or a name that could be read in two ways, goes into one line under the finished page, and so does a guess that I should check. Never invent a name, a date or a relative.
 
@@ -118,7 +118,7 @@ The three blocks are the same in both ways. In the whole file, change them with 
   { "id": "alex", "name": "Alex", "family": "Example", "sex": "M", "born": "1982" },
   { "id": "noa", "name": "Noa", "family": "Example", "sex": "F", "born": "2015", "mother": "dana", "father": "alex" },
   { "id": "ben", "name": "Ben", "family": "Sample", "sex": "M", "born": "about 1950", "died": "3 MAR 2015", "diedPlace": "Sampletown",
-    "work": "Teacher", "story": "Ben taught in Sampletown for thirty years.", "level": "family", "why": "Told by Dana." },
+    "residence": "Sampletown", "work": "Teacher", "story": "Ben taught in Sampletown for thirty years.", "level": "family", "why": "Told by Dana." },
   { "id": "ruth", "name": "Ruth", "family": "Sample", "birthFamily": "Model", "sex": "F", "born": "1953" } ]
 ```
 - `id`: short, in English letters, without spaces, different for everybody. Never change it later.
@@ -129,7 +129,7 @@ The three blocks are the same in both ways. In the whole file, change them with 
 - `names`: the person's name in other alphabets, as the family writes it. Ask before you make up a spelling.
 - For somebody whose death nobody recorded but who would be over 110 today, write `"died": true` and say in `why` that it is because of their age.
 - `level`: `family` (somebody in the family said so), `unverified` (only from an online tree), `probable` (one good record), `proven` (two independent records, or a headstone that names the parents or partner). `why` explains it in one sentence. What I tell you is `family`.
-- Also possible: `also` (other names), `marriedPlace` in a partner, `notes` (a list of texts), `sources` (`[{ "name": "Yad Vashem", "link": "https://…" }]`), `photos` (`["ben-1"]`, keys from the next block), `headstone` (`true`), `records` (`[{ "date": "1921", "title": "Census", "link": "https://…", "picture": "census-1921" }]`).
+- Also possible: `residence` (only the town), `also` (other names), `marriedPlace` in a partner, `notes` (a list of texts), `sources` (`[{ "name": "Yad Vashem", "link": "https://…" }]`), `photos` (`["ben-1"]`, keys from the next block), `headstone` (`true`), `records` (`[{ "date": "1921", "title": "Census", "link": "https://…", "picture": "census-1921" }]`).
 - Leave out what is not known. Never write "unknown" or "?" as a name: a parent who is not known is simply not in the list, and the page draws a dashed box for them. The one exception is a grandparent who joins an uncle, an aunt or a cousin to us: "Father of Ben", as the part on guest lists says.
 
 **3. `my-pictures`**, JSON. Add pictures by yourself, also those that the search finds. `img` is one of two things:
@@ -354,4 +354,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-37.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-38.
