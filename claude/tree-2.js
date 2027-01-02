@@ -7,7 +7,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint d929f550f54f
+Fingerprint f9383742961d
 You may also put unchanged copies of these files beside the page of your own family, in your own private space at your AI assistant.
 */
 for (const k of Object.keys(LANGS)) if (k !== 'en' && !WORDS[k]) delete LANGS[k]; // only the languages whose file is beside the page

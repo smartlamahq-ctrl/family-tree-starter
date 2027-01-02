@@ -38,7 +38,7 @@ Skip this part when my answers are already in the chat.
 >
 > Complete within 60 seconds using minimal implementation and testing.
 >
-> Reply only with the form and “Click here”.
+> Reply only with the form and “Click "Copy All"”.
 >
 > If I choose 2, ask me five short questions, one at a time and numbered: me and my spouse, children, brothers and sisters, parents, grandparents. Say once that “about 1960” and “I don’t know” are good answers.
 
@@ -356,4 +356,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-40.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-41.
