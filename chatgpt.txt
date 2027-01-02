@@ -101,7 +101,7 @@ Each block is one of the three JSON files. When I send you a page that is alread
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-48",
+  "centre": "dana", "guide": "SL-FT-49",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -148,7 +148,7 @@ A headstone's key is `stones/` and the person's id. `says` is what a record says
 **Before you give me the page, check it:** the script ran without an error and the number of people is right. That is enough. Say so if a check was not possible. If the page says that the family could not be read, it also says why: correct that.
 
 ### The export file
-Menu and Export save a finished tree as one ZIP. When I send you one, its `family-tree.json` holds the three blocks as `family`, `tree` and `pictures`. Put them into the page with a small script, and put each picture that has `file` back into `img` from the ZIP, as a data: address. It also says who I am (`centre`), so you need not ask. If my page has no Export and I ask for one, give me the same ZIP, with `"version": 1`.
+Menu and Export save a finished tree as one ZIP. When I send you one, its `family-tree.json` holds the three blocks as `family`, `tree` and `pictures`. Put them into the page unchanged, with a small script, and put each picture that has `file` back into `img` from the ZIP, as a data: address. It also says who I am (`centre`), so you need not ask. If my page has no Export and I ask for one, give me the same ZIP, with `"version": 1`.
 
 ### Give me the page
 Before you start, write one line: "I am building your tree. It takes a few minutes." Then write nothing until the site is ready. When it is ready, send one message of at most 30 words: the link of the site, one line for a guess that I must check, only if there is one, and as the last line one short question in my language: "Start searching now?" Write no instructions and no summary. When I say yes, open part 3 and follow it. If the site could not be made, say so, and tell me which part is ready. Do not pretend.
@@ -160,4 +160,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-48.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-49.

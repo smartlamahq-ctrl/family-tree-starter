@@ -75,7 +75,7 @@ The three blocks are the same in both ways. In the whole file, change them with 
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-48",
+  "centre": "dana", "guide": "SL-FT-49",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -128,7 +128,7 @@ In the tree I can edit people, add relatives and add photos. **If possible, buil
 Keep the same id for every person, and never empty that storage: the page puts your update and my changes together by itself.
 
 ### The export file
-Menu and Export save a finished tree as one ZIP. When I send you one, its `family-tree.json` holds the three blocks as `family`, `tree` and `pictures`. Put them into the page with a small script, and put each picture that has `file` back into `img` from the ZIP, as a data: address. It also says who I am (`centre`), so you need not ask. If my page has no Export and I ask for one, give me the same ZIP, with `"version": 1`.
+Menu and Export save a finished tree as one ZIP. When I send you one, its `family-tree.json` holds the three blocks as `family`, `tree` and `pictures`. Put them into the page unchanged, with a small script, and put each picture that has `file` back into `img` from the ZIP, as a data: address. It also says who I am (`centre`), so you need not ask. If my page has no Export and I ask for one, give me the same ZIP, with `"version": 1`.
 
 ### Give me the page
 Give me the finished file, and show it if this chat can show pages. If you cannot change a file in this chat, say so, and tell me which part is ready. Do not pretend.
@@ -159,4 +159,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-48.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-49.
