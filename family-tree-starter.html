@@ -11,7 +11,7 @@ https://tree.smartlama.app/build-your-own-tree. Without permission you may not s
 pass on its code apart from that, or use it to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
 "Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint 21b91bc3c4b0
+Fingerprint 24aa6fb1edb0
 The open-source parts inside, three.js and two fonts, keep their own licences: they are at the end of this file.
 
 FOR THE AI ASSISTANT. This page is finished. Do not rewrite it and do not read the long code at the end.
@@ -892,7 +892,7 @@ if("fan"===m&&innerWidth<=700)m="anc";const was=mode;mode=m;board.hidden="3d"===
 }else paint();if("3d"!==was)if(!foc&&L.par[L.ix.get(focusId||M.root)]>-2&&focusId&&focusId!==M.root){fit(0);focus(L.ix.get(focusId))}else fit(0)}else{$("hint").hidden=!0;draw();board.scrollTop=0;board.scrollLeft=0;middle();if("anc"===m&&narrow()&&!free)!function(){try{if(box.getItem("ftwide"))return;box.setItem("ftwide",1)}catch(e){return}
 setTimeout(()=>say("This view is best on a computer. Here, zoom with two fingers and drag to move around."),300)}();if(free&&"list"!==m)$("msg").hidden=!0}}for(const b of document.querySelectorAll("#tabs button"))b.onclick=()=>{if(!sheet.hidden)close();setMode(b.dataset.m)};addEventListener("pagehide",()=>{if(isOpen)try{
 sessionStorage.setItem("ftview",JSON.stringify([mode,...VIEW.map(k=>$(k).value),foc]))}catch(e){}});const VIEW=["up","who","col","y0","y1"],same=()=>{let a;try{a=JSON.parse(sessionStorage.getItem("ftview"));sessionStorage.removeItem("ftview")}catch(e){}if(!a||"reload"!==performance.getEntriesByType("navigation")[0]?.type)return null;VIEW.forEach((k,i)=>{$(k).value=a[i+1]});up=+$("up").value
-;who=$("who").value;colour=$("col").value;y0=$("y0").value?+$("y0").value:null;y1=$("y1").value?+$("y1").value:null;focused(!!a[VIEW.length+1]);return a[0]};(async()=>{$("made").dataset.v=["1.59.6",MY.guide].filter(Boolean).join(" / ");document.documentElement.dir=rtl_()?"rtl":"ltr";$("fullb").onclick=()=>{pops();!async function(){try{if(saveT)await flush();say("Preparing the file…")
+;who=$("who").value;colour=$("col").value;y0=$("y0").value?+$("y0").value:null;y1=$("y1").value?+$("y1").value:null;focused(!!a[VIEW.length+1]);return a[0]};(async()=>{$("made").dataset.v=["1.59.7",MY.guide].filter(Boolean).join(" / ");document.documentElement.dir=rtl_()?"rtl":"ltr";$("fullb").onclick=()=>{pops();!async function(){try{if(saveT)await flush();say("Preparing the file…")
 ;const text=document.getElementById("my-tree").textContent.trim(),{parts,links}=await TreeFile.pack({family:read_("my-family"),tree:"["===text[0]?JSON.parse(text):text,pictures:PICTURES,ged:Tree.write(M)},nearer_),d=new Date,a=el("a",{href:URL.createObjectURL(new Blob(parts,{type:"application/zip"})),
 download:"family-tree-"+[d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,"0")).join("-")+".zip"});if(Kept.file)await Kept.file(a.download,parts);else{a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)}
 say(links?"Saved. Some pictures are in the file only as links, because their sites do not let them be copied.":"Saved: one file with the whole family and all pictures.")}catch(e){console.error(e);say("This view cannot save or copy the file. Open the page in a browser and try again.")}}()};document.body.append(file_);addEventListener("tree-edits",()=>{guest=!Kept.edits;if(sel&&!formOpen())card()})
