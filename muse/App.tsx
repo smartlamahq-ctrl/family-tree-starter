@@ -1,15 +1,15 @@
 // The finished Smart Lama family tree inside a Muse Space. Free for private family use: https://smartlama.app
 //
-// Copy this file unchanged to client/src/App.tsx. The family is in tree-data.ts, and nothing here needs a change.
+// Copy this file unchanged to client/src/App.tsx. The family is in tree-data.ts, the Smart Lama script in family-tree-script.ts,
+// and nothing here needs a change.
 // The Smart Lama script builds the whole page in this document and does the waiting, the retries and the
 // merging of saved changes itself. So TreeStore below only passes the saved object to this Space's storage and back.
 // Do not add a cache, a retry, a reload or a frame around it.
 
 import { useEffect } from "react";
 import { api } from "./api";
-import { MY_FAMILY, MY_PICTURES, MY_TREE, SCRIPT_INSIDE } from "./tree-data";
-
-const SCRIPT_LINK = "https://cdn.jsdelivr.net/gh/smartlamahq-ctrl/family-tree-starter@main/family-tree.js";
+import { MY_FAMILY, MY_PICTURES, MY_TREE } from "./tree-data";
+import { FAMILY_TREE_SCRIPT } from "./family-tree-script"; // inside the page: a Space does not load a script from another address (tried 2 January 2027)
 
 type Saved = Record<string, unknown>;
 
@@ -23,6 +23,11 @@ declare global {
 function startTree(): void {
   if (window.__smartLamaTree) return; // React may run an effect twice
   window.__smartLamaTree = true;
+
+  // The app keeps room for its bar at the bottom of a phone. The tree replaces the page, so it takes that room along.
+  const shell = document.querySelector<HTMLElement>("[data-hatch-space-root]");
+  const room = shell ? getComputedStyle(shell).getPropertyValue("--bottom-padding").trim() : "";
+  if (room) document.documentElement.style.setProperty("--bottom-padding", room);
 
   window.TreeStore = {
     async load() {
@@ -49,8 +54,7 @@ function startTree(): void {
   }
 
   const script = document.createElement("script");
-  if (SCRIPT_INSIDE) script.textContent = SCRIPT_INSIDE;
-  else script.src = SCRIPT_LINK;
+  script.textContent = FAMILY_TREE_SCRIPT;
   document.body.append(script);
 }
 

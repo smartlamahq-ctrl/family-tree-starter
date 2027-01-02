@@ -47,14 +47,14 @@ If I say that this is all I know, stop asking and make the page.
 The page already exists. It was made by Smart Lama, with 3D, Family, Tree, List and a card for each person. It has no family in it. You only put my family into it, so do not design or write a page of your own.
 
 ### In Muse: the ready Space
-A Space that keeps what I change is a small app, and its files are ready. Use them, and write no files of your own. They are at https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/muse/ and are named `App.tsx`, `tree-data.ts`, `theme.css`, `actions.ts`, `schema.ts` and `tree_store.sql`.
+A Space that keeps what I change is a small app, and its files are ready. Use them, and write no files of your own. They are at https://raw.githubusercontent.com/smartlamahq-ctrl/family-tree-starter/main/muse/ and are named `App.tsx`, `tree-data.ts`, `family-tree-script.ts`, `theme.css`, `actions.ts`, `schema.ts` and `tree_store.sql`.
 
 1. Create the Space as an app with storage.
-2. Copy the files unchanged: `App.tsx`, `tree-data.ts` and `theme.css` into `client/src`, `actions.ts` and `schema.ts` into `server/src`, and add the table of `tree_store.sql` as the Space's next migration. Keep the Space's own `main.tsx`, `api.ts` and `index.html`, with my family name as the title.
+2. Copy the files unchanged: `App.tsx`, `tree-data.ts`, `family-tree-script.ts` and `theme.css` into `client/src`, `actions.ts` and `schema.ts` into `server/src`, and add the table of `tree_store.sql` as the Space's next migration. Keep the Space's own `main.tsx`, `api.ts` and `index.html`, with my family name as the title. `family-tree-script.ts` is the whole Smart Lama program, about 700 KB: save it as it comes, and do not read, shorten or rewrite it.
 3. Fill only the three texts at the top of `tree-data.ts` with my family, as "How to fill the starter" explains. They are the three blocks.
 4. Open the Space once and see that names show. That is the only check. The files are tested: do not test saving, the storage, a slow connection or other screens, and add no cache, retry, reload or frame.
 
-If names do not show, fill `SCRIPT_INSIDE` as `tree-data.ts` explains, and look once more. If that fails too, or a file does not open, or the Space cannot be an app, stop trying: make a plain Space with the small page of Way 1 below, as it is. Then my changes stay in my browser, and Menu and Export keeps them. Tell me in one line which of the two I got.
+If names do not show, or a file does not open, or the Space cannot be an app, stop trying: make a plain Space with the small page of Way 1 below, as it is. Then my changes stay in my browser, and Menu and Export keeps them. Tell me in one line which of the two I got.
 
 ### Get the page
 Use the first way that works here:
