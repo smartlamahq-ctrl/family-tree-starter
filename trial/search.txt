@@ -99,6 +99,7 @@ Before you use a page, open it and read it to the end. Follow the rules for the 
 - **Checked:** in one short line, how many searches and which sources, and which sites did not open. If a grave site did not open and it is worth my trouble, put its ready link and the request that belongs to it before the last line below.
 
 **Before you give me the page, check the pictures**, because links and stories without pictures are only half of a find. Go through the finds one by one:
+- **who else is in it?** Check by yourself every person who is named or pictured in each picture and document, also from its caption or its numbered list. Is each of them in the tree, and is the picture on the card of each? Add those whose tie to us is proven, and name the picture on all their cards. Never add anyone for the family name alone: name them as leads, with what would prove it, and follow those leads;
 - its picture is in `my-pictures`, made smaller, as part 2 explains, or you tried the download, the live browser and a picture of the screen. If you only forgot it, open the page again and get it now;
 - a card names it, in `photos`, `headstone` or `records`. A picture that no card names is not shown;
 - count: pictures found against pictures on the cards. If you can open the page, look at one or two of those cards too.

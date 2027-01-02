@@ -108,7 +108,7 @@ The three blocks are the same in both ways. In the whole file, change them with 
 - **the picture itself**, as in the examples. Use this for pictures that I send you, and for every picture you find. When a download is blocked, open the page in your live browser, enlarge the picture and save it there, or take a picture of the screen and cut it to the picture;
 - **its web address**, `"img": "https://…"`, only when nothing else works, because many private pages leave it empty. It must be the direct address of the picture file, which you really saw on the page. Never guess one. Many sites block this, and then the card says that a picture is missing.
 
-Never write a file name or a path, such as `images/ben.jpg`: the page is one file, and the card would stay empty. Put the same picture in only once, as a photo or as a record.
+Never write a file name or a path, such as `images/ben.jpg`: the page is one file, and the card would stay empty. Put each picture in only once, and name it on the card of everyone in it, as a photo or as a record.
 
 Always write `credit`, and put the link to the page into the person's `sources` or `records`. Make a picture that you put in smaller first: at most 1000 pixels on its longer side for a photo and 1600 for a record, as JPEG or WebP.
 ```
