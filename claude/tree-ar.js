@@ -6,8 +6,8 @@ finished page to your relatives. You may pass on the prompt and the starter unch
 https://tree.smartlama.app/build-your-own-tree. Without permission you may not sell them, publish a changed version, publish or
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
-"Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint cf5d9b88a401
+"Made with the free family tree tool by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
+Fingerprint 9ea262053c24
 You may also put unchanged copies of these files beside the page of your own family, in your own private space at your AI assistant.
 */
 MORE.ar=(()=>{const MONTH={Jan:"كانون الثاني",Feb:"شباط",Mar:"آذار",Apr:"نيسان",May:"أيار",Jun:"حزيران",Jul:"تموز",Aug:"آب",Sep:"أيلول",Oct:"تشرين الأول",Nov:"تشرين الثاني",Dec:"كانون الأول"};return{rtl:!0,comma:"، ",locale:"ar-u-nu-latn",plural:n=>1===n?0:2===n?1:n%100>2&&n%100<11?2:3,kin:(k,p)=>{
@@ -46,7 +46,7 @@ List:"اللائحة",Lived:"العمر","Lives in":"مكان السكن","Lived
 "Drag to turn, pinch or scroll to zoom, two fingers to move. A dashed outline is a parent who is not known yet. Squares are men, circles women.":"اسحبوا للتدوير، وباعدوا بين إصبعين أو مرّروا للتكبير، وحرّكوا بإصبعين. الإطار المتقطع هو أب أو أم لم يُعرف اسمه بعد. المربعات رجال والدوائر نساء.",
 "Only from an online tree so far. No document found yet.":"موجود في شجرة على الإنترنت فقط حتى الآن. لم يُعثر على وثيقة بعد.","Not known yet. When you find out who it is, tell your AI assistant and it will add them.":"غير معروف بعد. عندما تعرفون من هو، أخبروا مساعد الذكاء الاصطناعي وسيضيفه.","Your family tree starts here":"شجرة عائلتكم تبدأ من هنا",
 "This page is ready and waiting for your family. Give this file to your AI assistant together with the instructions. It asks you a few questions and gives the page back with your family in it.":"هذه الصفحة جاهزة وتنتظر عائلتكم. أعطوا هذا الملف لمساعد الذكاء الاصطناعي مع التعليمات. سيطرح عليكم بعض الأسئلة ويعيد إليكم الصفحة وفيها عائلتكم.","Get the instructions":"الحصول على التعليمات",
-"The family in this file could not be read. Ask your AI assistant to check it.":"تعذّرت قراءة العائلة في هذا الملف. اطلبوا من مساعد الذكاء الاصطناعي أن يفحصه.","Made with the free family tree by Smart Lama":"صُنع بشجرة العائلة المجانية من Smart Lama",You:"أنتم",Father:"الأب",Mother:"الأم",Grandfather:"الجد",Grandmother:"الجدة",Import:"استيراد",
+"The family in this file could not be read. Ask your AI assistant to check it.":"تعذّرت قراءة العائلة في هذا الملف. اطلبوا من مساعد الذكاء الاصطناعي أن يفحصه.","Made with the free family tree tool by Smart Lama":"صُنع بأداة شجرة العائلة المجانية من Smart Lama","By Smart Lama":"من Smart Lama",You:"أنتم",Father:"الأب",Mother:"الأم",Grandfather:"الجد",Grandmother:"الجدة",Import:"استيراد",
 "Back to the tree before the import":"العودة إلى الشجرة قبل الاستيراد","Preparing the file…":"جارٍ تجهيز الملف…","Saved: one file with the whole family and all pictures.":"تم الحفظ: ملف واحد فيه كل العائلة وكل الصور.","Saved. Some pictures are in the file only as links, because their sites do not let them be copied.":"تم الحفظ. بعض الصور موجودة في الملف كروابط فقط، لأن مواقعها لا تسمح بنسخها.",
 "This file could not be imported. Choose the file that Export saved, or a GEDCOM file.":"تعذّر استيراد هذا الملف. اختاروا الملف الذي حفظتموه عند التصدير، أو ملف GEDCOM.","This view cannot keep an imported tree. Give the file to your AI assistant.":"لا يمكن لهذا العرض الاحتفاظ بشجرة مستوردة. أعطوا الملف لمساعد الذكاء الاصطناعي.",
 "Imported, in this browser only. To change the page itself, give the file to your AI assistant.":"تم الاستيراد في هذا المتصفح فقط. لتغيير الصفحة نفسها، أعطوا الملف لمساعد الذكاء الاصطناعي.",

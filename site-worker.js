@@ -6,8 +6,8 @@ finished page to your relatives. You may pass on the prompt and the starter unch
 https://tree.smartlama.app/build-your-own-tree. Without permission you may not sell them, publish a changed version, publish or
 pass on their code apart from that, or use them to make a product or service for others. A page filled with your own family is not
 a changed version: relatives may keep it and pass it on in the family. This credit and the line
-"Made with the free family tree by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
-Fingerprint cf5d9b88a401
+"Made with the free family tree tool by Smart Lama" on the page stay. Terms: https://smartlama.app/terms
+Fingerprint 9ea262053c24
 */
 // A private site that holds one family tree and keeps what its owner changes in it. PAGE is the finished page, and the storage BUCKET keeps one file. It sends nothing anywhere else.
 const STORE = `<script>window.TreeStore = { async load() { const r = await fetch('/tree-data', { cache: 'no-store' }); return r.status === 200 ? r.json() : null; }, async save(x) { const r = await fetch('/tree-data', { method: x ? 'PUT' : 'DELETE', headers: { 'x-tree': '1' }, body: x ? JSON.stringify(x) : undefined }); if (!r.ok) throw Error('Not saved: ' + r.status); } };</script>`;

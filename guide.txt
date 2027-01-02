@@ -103,7 +103,7 @@ The three blocks are the same in both ways. In the whole file, change them with 
 ```
 { "title": { "en": "Sample Family Tree", "es": "Árbol familiar Sample" },
   "languages": ["en", "es"],
-  "centre": "dana", "guide": "SL-FT-51",
+  "centre": "dana", "guide": "SL-FT-52",
   "texts": { "es": { "Sampletown": "Villa Sample", "Teacher": "Maestra", "Told by Dana.": "Lo contó Dana." } } }
 ```
 - `languages`: the first one is the main one. Choose from `en`, `he`, `es`, `ar`, `ru`. For another language say that the buttons will be in English, and write the family's own texts in that language.
@@ -164,7 +164,7 @@ Give me the finished file, and show it if this chat can show pages. If you canno
 The first time, write only this, translated and at most 80 words, and one line for a guess that I should check, or I will not read as far as the question at the end:
 - "Here is your family tree. Tap a person to see their card." If it did not open here in the chat, say in plain words how to open what you gave me, such as "tap the file". Do not say "browser" or "HTML". An iPhone may show a file from the Files app without running it, so there it is best opened inside this chat;
 - "Something is wrong or missing? Just tell me. To send it to your family, write: send."
-- "Made with the free family tree by Smart Lama: https://tree.smartlama.app/build-your-own-tree"
+- "Made with the free family tree tool by Smart Lama: https://tree.smartlama.app/build-your-own-tree"
 
 When I want to send it, explain it for the phone or computer I use, one short line for each step. Say once that nobody else sees my tree unless I send it, and that it shows living people and children, so I choose who gets it. Give me a short message to go with it: "This is our family tree. Tap a person to see more. Anything to correct or add? Tell me." Tell me also to keep my own copy, because my family is only in there.
 
@@ -180,7 +180,7 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 - Tapping the person in the middle opens a card: names, dates and places, work, story, parents, partner, children, sources, photos.
 - A dashed box where a parent is not known.
 - Dark green ground (#0f3528), light letters (#eff6ea), large text, buttons at least 44 pixels high, and it must fit a phone 360 pixels wide. For Hebrew and Arabic the whole page runs from right to left.
-- A menu with one button that saves the family as a file, and at the bottom the line "Made with the free family tree by Smart Lama", linked to https://smartlama.app/.
+- A menu with one button that saves the family as a file, and at the bottom the line "Made with the free family tree tool by Smart Lama", linked to https://tree.smartlama.app/build-your-own-tree. Below the button in the menu stands "By Smart Lama", linked to https://smartlama.app/.
 
 # Part 3. The online search
 
@@ -364,4 +364,4 @@ This text and the starter are free for private family use. I may use them, also 
 
 The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-51.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-52.
