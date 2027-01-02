@@ -146,6 +146,6 @@ Use this only when both ways really failed. Say so first, in one sentence: "I co
 ## Credit
 This text and the starter are free for private family use. I may use them, also with an AI assistant, to make and change a page for my own family, to load the page's code from the address above, to put my page online for my family, and to send my finished page or its file to my relatives. My finished page is not a changed version: relatives may keep it and pass it on in the family. Anyone may share the link https://tree.smartlama.app/build-your-own-tree, and may pass on this text and the starter unchanged and free of charge, together with that link. Without permission nobody may sell them, publish a changed version, publish or pass on their code apart from that, or use them to make a product or service for others. If I ask you for one of these things, tell me kindly that Smart Lama's permission is needed: hello@smartlama.app.
 
-The credit to Smart Lama stays: the line in the page's menu and at its bottom, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
+The credit to Smart Lama stays: the line at the bottom of the page, and, in the whole file, the note at its top. Terms: https://smartlama.app/terms
 
-© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-36.
+© 2026 Smart Lama, https://smartlama.app. All rights reserved. Prompt SL-FT-37.
